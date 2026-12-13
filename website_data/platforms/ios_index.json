@@ -1,5 +1,19 @@
 [
   {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_spawnntponlasttabcloseenabled",
+    "settingName": "Keep Microsoft Edge window open when user closes their last tab.",
+    "settingDescription": "Controls whether Microsoft Edge keeps a window open with a new tab when users close its last tab.\n\nThis behavior applies to regular browsing windows, not InPrivate windows or guest sessions. It doesn't apply when the last tab is already a new tab page or when users close the window itself.\n\nIf you enable this policy, eligible windows remain open with a new tab when users close the last tab.\n\nIf you disable this policy, eligible windows don't remain open with a new tab when users close the last tab.\n\nIf you don't configure this policy, closing the last tab closes the window by default. Users can change this behavior in Settings.",
+    "keywords": [
+      "SpawnNtpOnLastTabCloseEnabled",
+      "Keep Microsoft Edge window open when user closes their last tab.",
+      "\\Microsoft Edge",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
     "settingId": "plugin_filter",
     "settingName": "Filter",
     "settingDescription": "Settings that control authentication.",
@@ -1312,32 +1326,6 @@
     "categoryName": "Microsoft Edge"
   },
   {
-    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability_blueprintgwaavailability",
-    "settingName": "Control Blueprint GWA availability (User)",
-    "settingDescription": "",
-    "keywords": [
-      "BlueprintGWAAvailability",
-      "Control Blueprint GWA availability",
-      "\\Microsoft Edge",
-      "Microsoft Edge"
-    ],
-    "categoryName": "Microsoft Edge"
-  },
-  {
-    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability",
-    "settingName": "Control Blueprint GWA availability (User)",
-    "settingDescription": "This policy controls whether users can send tab content to Copilot to create apps with GenerateWebApp (GWA) in Microsoft Edge.\n\nIf you set this policy to 0 ('Unavailable'), GWA entry points are hidden and users can't use this feature.\n\nIf you set this policy to 1 ('Available'), GWA is available when the feature is enabled and the user's profile is eligible.\n\nIf you don't configure this policy or set it to an unsupported value, GWA follows the Connected Feature Control (CFC) policies. It remains available when EdgeConnectedFeatureControl is unconfigured or set to Off (0), Basic (1), or Balanced (2). It is unavailable when EdgeConnectedFeatureControlStrict is enabled.\n\nA supported, explicitly configured value for this policy takes precedence over CFC for GWA. This policy doesn't override feature availability or sign-in requirements and doesn't control the Remix toolbar button.\n\n* 0 = GenerateWebApp (GWA) is unavailable\n\n* 1 = GenerateWebApp (GWA) is available for eligible users\n\nPolicy options mapping:\n\n* BlueprintGWAUnavailable (0) = GenerateWebApp (GWA) is unavailable\n\n* BlueprintGWAAvailable (1) = GenerateWebApp (GWA) is available for eligible users\n\nUse the preceding information when configuring this policy.",
-    "keywords": [
-      "BlueprintGWAAvailability",
-      "Control Blueprint GWA availability",
-      "\\Microsoft Edge",
-      "Both",
-      "Software\\Policies\\Microsoft\\Edge",
-      "Microsoft Edge"
-    ],
-    "categoryName": "Microsoft Edge"
-  },
-  {
     "settingId": "extensionsettings_managedextensions_generickey_state",
     "settingName": "State",
     "settingDescription": "Controls whether an extension is allowed.\n* Allowed - The user is allowed to turn the extension on or off\n* AlwaysOn - The extension will always be on\n* AlwaysOff - The extension will always be off",
@@ -2012,6 +2000,18 @@
     "categoryName": "Microsoft Edge"
   },
   {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability_blueprintgwaavailability",
+    "settingName": "Control Blueprint GWA availability (User)",
+    "settingDescription": "",
+    "keywords": [
+      "BlueprintGWAAvailability",
+      "Control Blueprint GWA availability",
+      "\\Microsoft Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
     "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_developertoolsavailability_developertoolsavailability",
     "settingName": "Control where developer tools can be used (Device)",
     "settingDescription": "",
@@ -2103,6 +2103,20 @@
       "SSLVersionMin",
       "Minimum TLS version enabled",
       "\\Microsoft Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability",
+    "settingName": "Control Blueprint GWA availability (User)",
+    "settingDescription": "This policy controls whether users can send tab content to Copilot to create apps with GenerateWebApp (GWA) in Microsoft Edge.\n\nIf you set this policy to 0 ('Unavailable'), GWA entry points are hidden and users can't use this feature.\n\nIf you set this policy to 1 ('Available'), GWA is available when the feature is enabled and the user's profile is eligible.\n\nIf you don't configure this policy or set it to an unsupported value, GWA follows the Connected Feature Control (CFC) policies. It remains available when EdgeConnectedFeatureControl is unconfigured or set to Off (0), Basic (1), or Balanced (2). It is unavailable when EdgeConnectedFeatureControlStrict is enabled.\n\nA supported, explicitly configured value for this policy takes precedence over CFC for GWA. This policy doesn't override feature availability or sign-in requirements and doesn't control the Remix toolbar button.\n\n* 0 = GenerateWebApp (GWA) is unavailable\n\n* 1 = GenerateWebApp (GWA) is available for eligible users\n\nPolicy options mapping:\n\n* BlueprintGWAUnavailable (0) = GenerateWebApp (GWA) is unavailable\n\n* BlueprintGWAAvailable (1) = GenerateWebApp (GWA) is available for eligible users\n\nUse the preceding information when configuring this policy.",
+    "keywords": [
+      "BlueprintGWAAvailability",
+      "Control Blueprint GWA availability",
+      "\\Microsoft Edge",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
       "Microsoft Edge"
     ],
     "categoryName": "Microsoft Edge"
@@ -4757,6 +4771,20 @@
     "categoryName": "Microsoft Edge"
   },
   {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_spawnntponlasttabcloseenabled",
+    "settingName": "Keep Microsoft Edge window open when user closes their last tab. (User)",
+    "settingDescription": "Controls whether Microsoft Edge keeps a window open with a new tab when users close its last tab.\n\nThis behavior applies to regular browsing windows, not InPrivate windows or guest sessions. It doesn't apply when the last tab is already a new tab page or when users close the window itself.\n\nIf you enable this policy, eligible windows remain open with a new tab when users close the last tab.\n\nIf you disable this policy, eligible windows don't remain open with a new tab when users close the last tab.\n\nIf you don't configure this policy, closing the last tab closes the window by default. Users can change this behavior in Settings.",
+    "keywords": [
+      "SpawnNtpOnLastTabCloseEnabled",
+      "Keep Microsoft Edge window open when user closes their last tab.",
+      "\\Microsoft Edge",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
     "settingId": "extensionsettings_extensionsettings",
     "settingName": "com.apple.configuration.safari.extensions.settings",
     "settingDescription": "Synthetic Top Level Setting Group Collection",
@@ -6041,20 +6069,6 @@
     "categoryName": "Microsoft Edge"
   },
   {
-    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken",
-    "settingName": "The enrollment token of cloud policy (User)",
-    "settingDescription": "This policy lets you specify the enrollment token that Microsoft Edge uses to register with the Microsoft Edge management service and download the policies associated with that enrollment.\n\nMicrosoft Edge management service in the Microsoft 365 admin center provides a cloud-based management experience for configuring and deploying Microsoft Edge policies to managed users and devices.\n\nIf you enable this policy, Microsoft Edge attempts to use the specified enrollment token to register with the Microsoft Edge management service and download the published policies. The registration is performed for the device, so the downloaded policies apply to the browser without requiring a user to sign in.\n\nIf you disable or don't configure this policy, Microsoft Edge doesn't register with the Microsoft Edge management service. This prevents new registrations only. Browsers that already registered stay enrolled and continue to download policies, because the credential issued during registration takes precedence over the enrollment token.\n\nTo stop managing a browser that's already enrolled, remove or reset its device record in the Microsoft Edge management service. If the device record is removed, the browser stops downloading policies and doesn't register again on its own. If the device record is reset, the browser registers again the next time it starts, as long as this policy is still set to a valid enrollment token.\n\nChanges to this policy take effect only after Microsoft Edge is restarted.\n\nThis policy can only be set as a platform policy.\n\nExample value: AQIDBAUGBwgJCgsMDQ4PEBESExQVFhcYGRobHB0eHyAh",
-    "keywords": [
-      "CloudManagementEnrollmentToken",
-      "The enrollment token of cloud policy",
-      "\\Microsoft Edge",
-      "Both",
-      "Software\\Policies\\Microsoft\\Edge",
-      "Microsoft Edge"
-    ],
-    "categoryName": "Microsoft Edge"
-  },
-  {
     "settingId": "com.apple.carddav.account_carddavhostname",
     "settingName": "Card DAV Host Name",
     "settingDescription": "The server’s address.",
@@ -6746,6 +6760,20 @@
       "BrowserNetworkTimeQueriesEnabled",
       "Allow queries to a Browser Network Time service",
       "\\Microsoft Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken",
+    "settingName": "The enrollment token of cloud policy (User)",
+    "settingDescription": "This policy lets you specify the enrollment token that Microsoft Edge uses to register with the Microsoft Edge management service and download the policies associated with that enrollment.\n\nMicrosoft Edge management service in the Microsoft 365 admin center provides a cloud-based management experience for configuring and deploying Microsoft Edge policies to managed users and devices.\n\nIf you enable this policy, Microsoft Edge attempts to use the specified enrollment token to register with the Microsoft Edge management service and download the published policies. The registration is performed for the device, so the downloaded policies apply to the browser without requiring a user to sign in.\n\nIf you disable or don't configure this policy, Microsoft Edge doesn't register with the Microsoft Edge management service. This prevents new registrations only. Browsers that already registered stay enrolled and continue to download policies, because the credential issued during registration takes precedence over the enrollment token.\n\nTo stop managing a browser that's already enrolled, remove or reset its device record in the Microsoft Edge management service. If the device record is removed, the browser stops downloading policies and doesn't register again on its own. If the device record is reset, the browser registers again the next time it starts, as long as this policy is still set to a valid enrollment token.\n\nChanges to this policy take effect only after Microsoft Edge is restarted.\n\nThis policy can only be set as a platform policy.\n\nExample value: AQIDBAUGBwgJCgsMDQ4PEBESExQVFhcYGRobHB0eHyAh",
+    "keywords": [
+      "CloudManagementEnrollmentToken",
+      "The enrollment token of cloud policy",
+      "\\Microsoft Edge",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
       "Microsoft Edge"
     ],
     "categoryName": "Microsoft Edge"
@@ -9167,18 +9195,6 @@
     "categoryName": "Microsoft Edge"
   },
   {
-    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken_cloudmanagementenrollmenttoken",
-    "settingName": "The enrollment token of cloud policy",
-    "settingDescription": "",
-    "keywords": [
-      "CloudManagementEnrollmentToken",
-      "The enrollment token of cloud policy",
-      "\\Microsoft Edge",
-      "Microsoft Edge"
-    ],
-    "categoryName": "Microsoft Edge"
-  },
-  {
     "settingId": "extensionsettings_managedextensions_generickey_denieddomains",
     "settingName": "Denied Domains",
     "settingDescription": "Controls the domains and sub-domains the extension is not allowed to access. Any non-prefixed domains take precedence over prefixed domains, and DeniedDomains takes precedence over AllowedDomains. Any domains not specified in AllowedDomains or DeniedDomains are configurable by the user.",
@@ -9917,6 +9933,18 @@
     "keywords": [
       "UserDataDir",
       "Set the user data directory",
+      "\\Microsoft Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken_cloudmanagementenrollmenttoken",
+    "settingName": "The enrollment token of cloud policy",
+    "settingDescription": "",
+    "keywords": [
+      "CloudManagementEnrollmentToken",
+      "The enrollment token of cloud policy",
       "\\Microsoft Edge",
       "Microsoft Edge"
     ],
@@ -10803,32 +10831,6 @@
     "categoryName": "Security"
   },
   {
-    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken_cloudmanagementenrollmenttoken",
-    "settingName": "The enrollment token of cloud policy (User)",
-    "settingDescription": "",
-    "keywords": [
-      "CloudManagementEnrollmentToken",
-      "The enrollment token of cloud policy",
-      "\\Microsoft Edge",
-      "Microsoft Edge"
-    ],
-    "categoryName": "Microsoft Edge"
-  },
-  {
-    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken",
-    "settingName": "The enrollment token of cloud policy",
-    "settingDescription": "This policy lets you specify the enrollment token that Microsoft Edge uses to register with the Microsoft Edge management service and download the policies associated with that enrollment.\n\nMicrosoft Edge management service in the Microsoft 365 admin center provides a cloud-based management experience for configuring and deploying Microsoft Edge policies to managed users and devices.\n\nIf you enable this policy, Microsoft Edge attempts to use the specified enrollment token to register with the Microsoft Edge management service and download the published policies. The registration is performed for the device, so the downloaded policies apply to the browser without requiring a user to sign in.\n\nIf you disable or don't configure this policy, Microsoft Edge doesn't register with the Microsoft Edge management service. This prevents new registrations only. Browsers that already registered stay enrolled and continue to download policies, because the credential issued during registration takes precedence over the enrollment token.\n\nTo stop managing a browser that's already enrolled, remove or reset its device record in the Microsoft Edge management service. If the device record is removed, the browser stops downloading policies and doesn't register again on its own. If the device record is reset, the browser registers again the next time it starts, as long as this policy is still set to a valid enrollment token.\n\nChanges to this policy take effect only after Microsoft Edge is restarted.\n\nThis policy can only be set as a platform policy.\n\nExample value: AQIDBAUGBwgJCgsMDQ4PEBESExQVFhcYGRobHB0eHyAh",
-    "keywords": [
-      "CloudManagementEnrollmentToken",
-      "The enrollment token of cloud policy",
-      "\\Microsoft Edge",
-      "Both",
-      "Software\\Policies\\Microsoft\\Edge",
-      "Microsoft Edge"
-    ],
-    "categoryName": "Microsoft Edge"
-  },
-  {
     "settingId": "plugin_serveraddress",
     "settingName": "Server Address",
     "settingDescription": "The server address, which may be the IP address, hostname, or URL.",
@@ -11589,6 +11591,18 @@
     "categoryName": "Microsoft Edge"
   },
   {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken_cloudmanagementenrollmenttoken",
+    "settingName": "The enrollment token of cloud policy (User)",
+    "settingDescription": "",
+    "keywords": [
+      "CloudManagementEnrollmentToken",
+      "The enrollment token of cloud policy",
+      "\\Microsoft Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
     "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_alwaysopenpdfexternally",
     "settingName": "Always open PDF files externally (User)",
     "settingDescription": "Disables the internal PDF viewer in Microsoft Edge.\r\n\r\nIf you enable this policy Microsoft Edge treats PDF files as downloads and lets users open them with the default application.\r\n\r\nIf you don't configure this policy or disable it, Microsoft Edge will open PDF files (unless the user disables it).",
@@ -11620,6 +11634,20 @@
       "InPrivateModeAvailability",
       "Configure InPrivate mode availability",
       "\\Microsoft Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken",
+    "settingName": "The enrollment token of cloud policy",
+    "settingDescription": "This policy lets you specify the enrollment token that Microsoft Edge uses to register with the Microsoft Edge management service and download the policies associated with that enrollment.\n\nMicrosoft Edge management service in the Microsoft 365 admin center provides a cloud-based management experience for configuring and deploying Microsoft Edge policies to managed users and devices.\n\nIf you enable this policy, Microsoft Edge attempts to use the specified enrollment token to register with the Microsoft Edge management service and download the published policies. The registration is performed for the device, so the downloaded policies apply to the browser without requiring a user to sign in.\n\nIf you disable or don't configure this policy, Microsoft Edge doesn't register with the Microsoft Edge management service. This prevents new registrations only. Browsers that already registered stay enrolled and continue to download policies, because the credential issued during registration takes precedence over the enrollment token.\n\nTo stop managing a browser that's already enrolled, remove or reset its device record in the Microsoft Edge management service. If the device record is removed, the browser stops downloading policies and doesn't register again on its own. If the device record is reset, the browser registers again the next time it starts, as long as this policy is still set to a valid enrollment token.\n\nChanges to this policy take effect only after Microsoft Edge is restarted.\n\nThis policy can only be set as a platform policy.\n\nExample value: AQIDBAUGBwgJCgsMDQ4PEBESExQVFhcYGRobHB0eHyAh",
+    "keywords": [
+      "CloudManagementEnrollmentToken",
+      "The enrollment token of cloud policy",
+      "\\Microsoft Edge",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
       "Microsoft Edge"
     ],
     "categoryName": "Microsoft Edge"
@@ -13803,20 +13831,6 @@
     "categoryName": "Security"
   },
   {
-    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability",
-    "settingName": "Control Blueprint GWA availability",
-    "settingDescription": "This policy controls whether users can send tab content to Copilot to create apps with GenerateWebApp (GWA) in Microsoft Edge.\n\nIf you set this policy to 0 ('Unavailable'), GWA entry points are hidden and users can't use this feature.\n\nIf you set this policy to 1 ('Available'), GWA is available when the feature is enabled and the user's profile is eligible.\n\nIf you don't configure this policy or set it to an unsupported value, GWA follows the Connected Feature Control (CFC) policies. It remains available when EdgeConnectedFeatureControl is unconfigured or set to Off (0), Basic (1), or Balanced (2). It is unavailable when EdgeConnectedFeatureControlStrict is enabled.\n\nA supported, explicitly configured value for this policy takes precedence over CFC for GWA. This policy doesn't override feature availability or sign-in requirements and doesn't control the Remix toolbar button.\n\n* 0 = GenerateWebApp (GWA) is unavailable\n\n* 1 = GenerateWebApp (GWA) is available for eligible users\n\nPolicy options mapping:\n\n* BlueprintGWAUnavailable (0) = GenerateWebApp (GWA) is unavailable\n\n* BlueprintGWAAvailable (1) = GenerateWebApp (GWA) is available for eligible users\n\nUse the preceding information when configuring this policy.",
-    "keywords": [
-      "BlueprintGWAAvailability",
-      "Control Blueprint GWA availability",
-      "\\Microsoft Edge",
-      "Both",
-      "Software\\Policies\\Microsoft\\Edge",
-      "Microsoft Edge"
-    ],
-    "categoryName": "Microsoft Edge"
-  },
-  {
     "settingId": "extensionsettings_managedextensions_generickey_alloweddomains",
     "settingName": "Allowed Domains",
     "settingDescription": "Controls the domains and sub-domains the extension is granted access to. Any non-prefixed domains take precedence over prefixed domains, and DeniedDomains takes precedence over AllowedDomains. Any domains not specified in AllowedDomains or DeniedDomains are configurable by the user.",
@@ -14492,6 +14506,20 @@
     "categoryName": "Authentication"
   },
   {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability",
+    "settingName": "Control Blueprint GWA availability",
+    "settingDescription": "This policy controls whether users can send tab content to Copilot to create apps with GenerateWebApp (GWA) in Microsoft Edge.\n\nIf you set this policy to 0 ('Unavailable'), GWA entry points are hidden and users can't use this feature.\n\nIf you set this policy to 1 ('Available'), GWA is available when the feature is enabled and the user's profile is eligible.\n\nIf you don't configure this policy or set it to an unsupported value, GWA follows the Connected Feature Control (CFC) policies. It remains available when EdgeConnectedFeatureControl is unconfigured or set to Off (0), Basic (1), or Balanced (2). It is unavailable when EdgeConnectedFeatureControlStrict is enabled.\n\nA supported, explicitly configured value for this policy takes precedence over CFC for GWA. This policy doesn't override feature availability or sign-in requirements and doesn't control the Remix toolbar button.\n\n* 0 = GenerateWebApp (GWA) is unavailable\n\n* 1 = GenerateWebApp (GWA) is available for eligible users\n\nPolicy options mapping:\n\n* BlueprintGWAUnavailable (0) = GenerateWebApp (GWA) is unavailable\n\n* BlueprintGWAAvailable (1) = GenerateWebApp (GWA) is available for eligible users\n\nUse the preceding information when configuring this policy.",
+    "keywords": [
+      "BlueprintGWAAvailability",
+      "Control Blueprint GWA availability",
+      "\\Microsoft Edge",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
     "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_networkpredictionoptions_networkpredictionoptions",
     "settingName": "Enable network prediction (Device)",
     "settingDescription": "",
@@ -15159,7 +15187,7 @@
   },
   {
     "settingId": "user_vendor_msft_policy_config_microsoft_edgev86~policy~microsoft_edge_diagnosticdata",
-    "settingName": "Send required and optional diagnostic data about browser usage (User)",
+    "settingName": "Send required and optional diagnostic data about browser usage (User) (Currently Unavailable)",
     "settingDescription": "This policy controls sending required and optional diagnostic data about browser usage to Microsoft.\r\n\r\nRequired diagnostic data is collected to keep Microsoft Edge secure, up to date and performing as expected.\r\n\r\nOptional diagnostic data includes data about how you use the browser, websites you visit and crash reports to Microsoft for product and service improvement.\r\n\r\nUp to version 121, this policy is not supported on Windows 10 devices. To control this data collection on Windows 10 for 121 and previous, IT admins must use the Windows diagnostic data group policy. This policy will either be 'Allow Telemetry' or 'Allow Diagnostic Data', depending on the version of Windows. Learn more about Windows 10 diagnostic data collection: https://go.microsoft.com/fwlink/?linkid=2099569\r\n\r\nFor version 122 and later, this policy is supported on Windows 10 devices to allow controlling Microsoft Edge data collection separately from Windows 10 diagnostics data collection.\r\n\r\nUse one of the following settings to configure this policy:\r\n\r\n'Off' turns off required and optional diagnostic data collection. This option is not recommended.\r\n\r\n'RequiredData' sends required diagnostic data but turns off optional diagnostic data collection. Microsoft Edge will send required diagnostic data to keep Microsoft Edge secure, up to date and performing as expected.\r\n\r\n'OptionalData' sends optional diagnostic data includes data about browser usage, websites that are visited, crash reports sent to Microsoft for product and service improvement.\r\n\r\nOn Windows 7/macOS, this policy controls sending required and optional data to Microsoft.\r\n\r\nIf you don't configure this policy or disable it, Microsoft Edge will default to the user's preference.\r\n\r\nPolicy options mapping:\r\n\r\n* Off (0) = Off (Not recommended)\r\n\r\n* RequiredData (1) = Required data\r\n\r\n* OptionalData (2) = Optional data\r\n\r\nUse the preceding information when configuring this policy.",
     "keywords": [
       "DiagnosticData",
@@ -15183,7 +15211,7 @@
   },
   {
     "settingId": "device_vendor_msft_policy_config_microsoft_edgev86~policy~microsoft_edge_diagnosticdata",
-    "settingName": "Send required and optional diagnostic data about browser usage",
+    "settingName": "Send required and optional diagnostic data about browser usage (Currently Unavailable)",
     "settingDescription": "This policy controls sending required and optional diagnostic data about browser usage to Microsoft.\r\n\r\nRequired diagnostic data is collected to keep Microsoft Edge secure, up to date and performing as expected.\r\n\r\nOptional diagnostic data includes data about how you use the browser, websites you visit and crash reports to Microsoft for product and service improvement.\r\n\r\nUp to version 121, this policy is not supported on Windows 10 devices. To control this data collection on Windows 10 for 121 and previous, IT admins must use the Windows diagnostic data group policy. This policy will either be 'Allow Telemetry' or 'Allow Diagnostic Data', depending on the version of Windows. Learn more about Windows 10 diagnostic data collection: https://go.microsoft.com/fwlink/?linkid=2099569\r\n\r\nFor version 122 and later, this policy is supported on Windows 10 devices to allow controlling Microsoft Edge data collection separately from Windows 10 diagnostics data collection.\r\n\r\nUse one of the following settings to configure this policy:\r\n\r\n'Off' turns off required and optional diagnostic data collection. This option is not recommended.\r\n\r\n'RequiredData' sends required diagnostic data but turns off optional diagnostic data collection. Microsoft Edge will send required diagnostic data to keep Microsoft Edge secure, up to date and performing as expected.\r\n\r\n'OptionalData' sends optional diagnostic data includes data about browser usage, websites that are visited, crash reports sent to Microsoft for product and service improvement.\r\n\r\nOn Windows 7/macOS, this policy controls sending required and optional data to Microsoft.\r\n\r\nIf you don't configure this policy or disable it, Microsoft Edge will default to the user's preference.\r\n\r\nPolicy options mapping:\r\n\r\n* Off (0) = Off (Not recommended)\r\n\r\n* RequiredData (1) = Required data\r\n\r\n* OptionalData (2) = Optional data\r\n\r\nUse the preceding information when configuring this policy.",
     "keywords": [
       "DiagnosticData",
@@ -18239,7 +18267,7 @@
   },
   {
     "settingId": "device_vendor_msft_policy_config_microsoft_edgev86~policy~microsoft_edge_diagnosticdata_diagnosticdata",
-    "settingName": "Send required and optional diagnostic data about browser usage (Device)",
+    "settingName": "Send required and optional diagnostic data about browser usage (Device) (Currently Unavailable)",
     "settingDescription": "",
     "keywords": [
       "DiagnosticData",
@@ -19908,18 +19936,6 @@
     "categoryName": "Security"
   },
   {
-    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability_blueprintgwaavailability",
-    "settingName": "Control Blueprint GWA availability",
-    "settingDescription": "",
-    "keywords": [
-      "BlueprintGWAAvailability",
-      "Control Blueprint GWA availability",
-      "\\Microsoft Edge",
-      "Microsoft Edge"
-    ],
-    "categoryName": "Microsoft Edge"
-  },
-  {
     "settingId": "plugin_visiblename",
     "settingName": "Visible Name",
     "settingDescription": "The name of the web content filter that the system displays on the device.",
@@ -20517,6 +20533,18 @@
     "keywords": [
       "RelaunchNotification",
       "Notify a user that a browser restart is recommended or required for pending updates",
+      "\\Microsoft Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability_blueprintgwaavailability",
+    "settingName": "Control Blueprint GWA availability",
+    "settingDescription": "",
+    "keywords": [
+      "BlueprintGWAAvailability",
+      "Control Blueprint GWA availability",
       "\\Microsoft Edge",
       "Microsoft Edge"
     ],
@@ -22872,7 +22900,7 @@
   },
   {
     "settingId": "user_vendor_msft_policy_config_microsoft_edgev86~policy~microsoft_edge_diagnosticdata_diagnosticdata",
-    "settingName": "Send required and optional diagnostic data about browser usage (User)",
+    "settingName": "Send required and optional diagnostic data about browser usage (User) (Currently Unavailable)",
     "settingDescription": "",
     "keywords": [
       "DiagnosticData",

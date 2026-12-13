@@ -1,5 +1,32 @@
 [
   {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~proxy_enableproxyoverriderulesforallusers_enableproxyoverriderulesforallusers",
+    "settingName": "Allow proxy override rules for unaffiliated users:",
+    "settingDescription": "",
+    "keywords": [
+      "EnableProxyOverrideRulesForAllUsers",
+      "Allow proxy override rules for unaffiliated users",
+      "\\Microsoft Edge\\Proxy server",
+      "Microsoft Edge\\Proxy server",
+      "Proxy server"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_spawnntponlasttabcloseenabled",
+    "settingName": "Keep Microsoft Edge window open when user closes their last tab.",
+    "settingDescription": "Controls whether Microsoft Edge keeps a window open with a new tab when users close its last tab.\n\nThis behavior applies to regular browsing windows, not InPrivate windows or guest sessions. It doesn't apply when the last tab is already a new tab page or when users close the window itself.\n\nIf you enable this policy, eligible windows remain open with a new tab when users close the last tab.\n\nIf you disable this policy, eligible windows don't remain open with a new tab when users close the last tab.\n\nIf you don't configure this policy, closing the last tab closes the window by default. Users can change this behavior in Settings.",
+    "keywords": [
+      "SpawnNtpOnLastTabCloseEnabled",
+      "Keep Microsoft Edge window open when user closes their last tab.",
+      "\\Microsoft Edge",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
     "settingId": "com.microsoft.edge.mamedgeappconfigsettings.pdflocalfileaccessallowedfordomains",
     "settingName": "Allow specified sites to access file:// URLs in the PDF Viewer",
     "settingDescription": "Controls which sites can access file:// URLs in the PDF Viewer.\n\nIf you enable this policy, sites in the list can access file:// URLs in the PDF Viewer.\n\nIf you disable or don't configure this policy, sites cannot access file:// URLs in the PDF Viewer.",
@@ -7317,7 +7344,7 @@
   },
   {
     "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~startup_restoreonstartup",
-    "settingName": "Action to take on Microsoft Edge startup (User)",
+    "settingName": "Action to take on Microsoft Edge startup (User) (Currently Unavailable)",
     "settingDescription": "Specify how Microsoft Edge behaves when it starts.\r\n\r\nIf you want a new tab to always open on startup, choose 'Open new tab' (5).\r\n\r\nIf you want to reopen URLs that were open the last time Microsoft Edge closed, choose 'Restore the last session' (1). The browsing session will be restored as it was. Note that this option disables some settings that rely on sessions or that perform actions on exit (such as Clear browsing data on exit or session-only cookies).\r\n\r\nIf you want to open a specific set of URLs, choose 'Open a list of URLs' (4).\r\n\r\nDisabling this setting is equivalent to leaving it not configured. Users will be able to change it in Microsoft Edge.\r\n\r\nThis policy is available only on Windows instances that are joined to a Microsoft Active Directory domain or Windows 10 Pro or Enterprise instances enrolled for device management.\r\n\r\n* 1 = Restore the last session\r\n\r\n* 4 = Open a list of URLs\r\n\r\n* 5 = Open a new tab",
     "keywords": [
       "RestoreOnStartup",
@@ -13414,28 +13441,30 @@
     "categoryName": "Windows Subsystem For Linux"
   },
   {
-    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability_blueprintgwaavailability",
-    "settingName": "Control Blueprint GWA availability (User)",
-    "settingDescription": "",
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~proxy_enableproxyoverriderulesforallusers",
+    "settingName": "Allow proxy override rules for unaffiliated users (User)",
+    "settingDescription": "When this policy is set to 0 or left unset, the ProxyOverrideRules policy will only be applied at the user scope for affiliated users on a managed browser.\n\nWhen this policy is set to 1, the ProxyOverrideRules policy will be applied at the user scope, even if that user is unaffiliated.",
     "keywords": [
-      "BlueprintGWAAvailability",
-      "Control Blueprint GWA availability",
-      "\\Microsoft Edge",
-      "Microsoft Edge"
+      "EnableProxyOverrideRulesForAllUsers",
+      "Allow proxy override rules for unaffiliated users",
+      "\\Microsoft Edge\\Proxy server",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Proxy server"
     ],
     "categoryName": "Microsoft Edge"
   },
   {
-    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability",
-    "settingName": "Control Blueprint GWA availability (User)",
-    "settingDescription": "This policy controls whether users can send tab content to Copilot to create apps with GenerateWebApp (GWA) in Microsoft Edge.\n\nIf you set this policy to 0 ('Unavailable'), GWA entry points are hidden and users can't use this feature.\n\nIf you set this policy to 1 ('Available'), GWA is available when the feature is enabled and the user's profile is eligible.\n\nIf you don't configure this policy or set it to an unsupported value, GWA follows the Connected Feature Control (CFC) policies. It remains available when EdgeConnectedFeatureControl is unconfigured or set to Off (0), Basic (1), or Balanced (2). It is unavailable when EdgeConnectedFeatureControlStrict is enabled.\n\nA supported, explicitly configured value for this policy takes precedence over CFC for GWA. This policy doesn't override feature availability or sign-in requirements and doesn't control the Remix toolbar button.\n\n* 0 = GenerateWebApp (GWA) is unavailable\n\n* 1 = GenerateWebApp (GWA) is available for eligible users\n\nPolicy options mapping:\n\n* BlueprintGWAUnavailable (0) = GenerateWebApp (GWA) is unavailable\n\n* BlueprintGWAAvailable (1) = GenerateWebApp (GWA) is available for eligible users\n\nUse the preceding information when configuring this policy.",
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixcustomremixesallowed",
+    "settingName": "Allow Custom Remixes (User)",
+    "settingDescription": "This policy allows your organization to control whether users can create and use Custom Remixes in Microsoft Edge.\n\nIf you enable this policy, users can create and use Custom Remixes.\n\nIf you disable this policy, users can't create, edit, or use Custom Remixes, including saved remixes. The Custom option is disabled and shows that it is managed by the organization. Appearance Remix remains available on domains not blocked by RemixDomainBlocklist. Previously saved remixes that can't be identified as Appearance Remixes are also blocked.\n\nIf you don't configure this policy, users can create and use Custom Remixes.\n\nThis policy doesn't enable Remix when RemixAvailability disables it or override RemixBulkExtractionAllowed. Baseline Remix system safeguards are always enforced. Organizations can't use this policy to change those safeguards or author custom rules.",
     "keywords": [
-      "BlueprintGWAAvailability",
-      "Control Blueprint GWA availability",
-      "\\Microsoft Edge",
+      "RemixCustomRemixesAllowed",
+      "Allow Custom Remixes",
+      "\\Microsoft Edge\\Remix settings",
       "Both",
       "Software\\Policies\\Microsoft\\Edge",
-      "Microsoft Edge"
+      "Remix settings"
     ],
     "categoryName": "Microsoft Edge"
   },
@@ -20523,6 +20552,18 @@
     "categoryName": "Microsoft Edge"
   },
   {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability_blueprintgwaavailability",
+    "settingName": "Control Blueprint GWA availability (User)",
+    "settingDescription": "",
+    "keywords": [
+      "BlueprintGWAAvailability",
+      "Control Blueprint GWA availability",
+      "\\Microsoft Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
     "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~proxy_pacmyipaddressipv4probeaddress_pacmyipaddressipv4probeaddress",
     "settingName": "Set the IPv4 route-probe address for PAC scripts (User)",
     "settingDescription": "",
@@ -20752,6 +20793,20 @@
       "SSLVersionMin",
       "Minimum TLS version enabled",
       "\\Microsoft Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability",
+    "settingName": "Control Blueprint GWA availability (User)",
+    "settingDescription": "This policy controls whether users can send tab content to Copilot to create apps with GenerateWebApp (GWA) in Microsoft Edge.\n\nIf you set this policy to 0 ('Unavailable'), GWA entry points are hidden and users can't use this feature.\n\nIf you set this policy to 1 ('Available'), GWA is available when the feature is enabled and the user's profile is eligible.\n\nIf you don't configure this policy or set it to an unsupported value, GWA follows the Connected Feature Control (CFC) policies. It remains available when EdgeConnectedFeatureControl is unconfigured or set to Off (0), Basic (1), or Balanced (2). It is unavailable when EdgeConnectedFeatureControlStrict is enabled.\n\nA supported, explicitly configured value for this policy takes precedence over CFC for GWA. This policy doesn't override feature availability or sign-in requirements and doesn't control the Remix toolbar button.\n\n* 0 = GenerateWebApp (GWA) is unavailable\n\n* 1 = GenerateWebApp (GWA) is available for eligible users\n\nPolicy options mapping:\n\n* BlueprintGWAUnavailable (0) = GenerateWebApp (GWA) is unavailable\n\n* BlueprintGWAAvailable (1) = GenerateWebApp (GWA) is available for eligible users\n\nUse the preceding information when configuring this policy.",
+    "keywords": [
+      "BlueprintGWAAvailability",
+      "Control Blueprint GWA availability",
+      "\\Microsoft Edge",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
       "Microsoft Edge"
     ],
     "categoryName": "Microsoft Edge"
@@ -21005,7 +21060,7 @@
   {
     "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~network_httpheaderinjection",
     "settingName": "Configure HTTP Header Injection for specific URL patterns (User)",
-    "settingDescription": "This policy lets you define rules that inject custom HTTP headers into web requests matching specific URL patterns. Headers injected by this policy take precedence over headers already present in the request and over modifications made by users or extensions.\n\nA common use case for this policy is enforcing tenant access controls by injecting custom headers (for example, X-Tenant-ID).\n\nThe policy accepts a list of Rules. Each Rule contains:\n\n* patterns: A list of URL patterns to match. For information about URL pattern format, see https://go.microsoft.com/fwlink/?linkid=2095322.\n\n* headers: A list of header objects to inject. Each object contains:\n\n* name: The name of the header to inject.\n\n* value: The value of the header to inject.\n\nIf multiple rules match a request, headers from all matching rules are applied. If multiple matching rules specify the same header name, the header from the most specific URL pattern is applied. If multiple matching patterns are equally specific, the header from the rule that appears last in the list is applied.\n\nHeader names must comply with RFC 2616 (https://www.rfc-editor.org/rfc/rfc2616). Header values must not contain NUL, CR, or LF characters. Individual headers can't exceed 8 KB. Invalid headers and URL patterns are ignored.\n\nThis policy supports a maximum of 500 URL patterns across all rules. Each rule can contain up to 20 headers. URL patterns and headers that exceed these limits are ignored.\n\nExample value:\n\n[\n  {\n    \"patterns\": [\n      \"example.com\",\n      \".example.org\"\n    ],\n    \"headers\": [\n      {\n        \"name\": \"X-Tenant-ID\",\n        \"value\": \"123456\"\n      },\n      {\n        \"name\": \"X-Custom-Header\",\n        \"value\": \"CustomValue\"\n      }\n    ]\n  }\n]",
+    "settingDescription": "This policy lets you define rules that inject custom HTTP headers into web requests matching specific URL patterns. Headers injected by this policy take precedence over headers already present in the request and over modifications made by users or extensions.\n\nIf you configure this policy, matching requests use the headers specified in the rules. If you don't configure this policy or configure an empty list, no custom headers are injected by this policy.\n\nA common use case for this policy is enforcing tenant access controls by injecting custom headers (for example, X-Tenant-ID).\n\nThe policy accepts a list of Rules. Each Rule contains:\n\n* patterns: A list of URL patterns to match. For information about URL pattern format, see https://go.microsoft.com/fwlink/?linkid=2095322.\n\n* headers: A list of header objects to inject. Each object contains:\n\n* name: The name of the header to inject.\n\n* value: The value of the header to inject.\n\nIf multiple rules match a request, headers from all matching rules are applied. If multiple matching rules specify the same header name, the header from the most specific URL pattern is applied. If multiple matching patterns are equally specific, the header from the rule that appears last in the list is applied.\n\nHeader names must comply with RFC 2616 (https://www.rfc-editor.org/rfc/rfc2616). Header values must not contain NUL, CR, or LF characters. Individual headers can't exceed 8 KB. Invalid headers and URL patterns are ignored.\n\nThis policy supports a maximum of 500 URL patterns across all rules. Each rule can contain up to 20 headers. URL patterns and headers that exceed these limits are ignored.\n\nNote: If a URL pattern matches unencrypted schemes (http://, ws://, or when the scheme is omitted), the configured headers might be transmitted in plain text over an unencrypted channel and may be exposed to network observers. To protect sensitive or identifying header values, restrict URL patterns to encrypted schemes (https:// or wss://).\n\nExample value:\n\n[\n  {\n    \"patterns\": [\n      \"https://example.com\",\n      \"https://.example.org\"\n    ],\n    \"headers\": [\n      {\n        \"name\": \"X-Tenant-ID\",\n        \"value\": \"123456\"\n      },\n      {\n        \"name\": \"X-Custom-Header\",\n        \"value\": \"CustomValue\"\n      }\n    ]\n  }\n]",
     "keywords": [
       "HttpHeaderInjection",
       "Configure HTTP Header Injection for specific URL patterns",
@@ -39393,6 +39448,20 @@
     "categoryName": "Microsoft Word 2016"
   },
   {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_spawnntponlasttabcloseenabled",
+    "settingName": "Keep Microsoft Edge window open when user closes their last tab. (User)",
+    "settingDescription": "Controls whether Microsoft Edge keeps a window open with a new tab when users close its last tab.\n\nThis behavior applies to regular browsing windows, not InPrivate windows or guest sessions. It doesn't apply when the last tab is already a new tab page or when users close the window itself.\n\nIf you enable this policy, eligible windows remain open with a new tab when users close the last tab.\n\nIf you disable this policy, eligible windows don't remain open with a new tab when users close the last tab.\n\nIf you don't configure this policy, closing the last tab closes the window by default. Users can change this behavior in Settings.",
+    "keywords": [
+      "SpawnNtpOnLastTabCloseEnabled",
+      "Keep Microsoft Edge window open when user closes their last tab.",
+      "\\Microsoft Edge",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
     "settingId": "com.microsoft.edge.mamedgeappconfigsettings.cacertificateswithconstraints",
     "settingName": "TLS certificates that should be trusted by Microsoft Edge for server authentication with constraints",
     "settingDescription": "This policy enables a list of TLS certificates that should be trusted by Microsoft Edge for server authentication, with constraints added outside the certificate. If no constraint of a certain type is present, then any name of that type is allowed.\nCertificates should be base64-encoded. At least one constraint must be specified for each certificate.\n\nThe permitted_dns_names field is a list of DNS names that are allowed for the certificate. If the DNS name in the certificate request doesn't match one of the specified DNS names, the certificate isn't trusted.\n\nThe permitted_cidrs field is a list of CIDR (Classless Inter-Domain Routing) ranges that will be allowed for the certificate. If the IP address in the certificate request doesn't fall within one of the permitted CIDR ranges, the certificate isn't trusted.",
@@ -47127,7 +47196,7 @@
   },
   {
     "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_recommended~startup_recommended_restoreonstartup_recommended",
-    "settingName": "Action to take on Microsoft Edge startup (User)",
+    "settingName": "Action to take on Microsoft Edge startup (User) (Currently Unavailable)",
     "settingDescription": "Specify how Microsoft Edge behaves when it starts.\r\n\r\nIf you want a new tab to always open on startup, choose 'Open new tab' (5).\r\n\r\nIf you want to reopen URLs that were open the last time Microsoft Edge closed, choose 'Restore the last session' (1). The browsing session will be restored as it was. Note that this option disables some settings that rely on sessions or that perform actions on exit (such as Clear browsing data on exit or session-only cookies).\r\n\r\nIf you want to open a specific set of URLs, choose 'Open a list of URLs' (4).\r\n\r\nDisabling this setting is equivalent to leaving it not configured. Users will be able to change it in Microsoft Edge.\r\n\r\nThis policy is available only on Windows instances that are joined to a Microsoft Active Directory domain or Windows 10 Pro or Enterprise instances enrolled for device management.\r\n\r\n* 1 = Restore the last session\r\n\r\n* 4 = Open a list of URLs\r\n\r\n* 5 = Open a new tab",
     "keywords": [
       "RestoreOnStartup_recommended",
@@ -47364,7 +47433,7 @@
   },
   {
     "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_recommended~startup_recommended_restoreonstartup_recommended_restoreonstartup",
-    "settingName": "Action to take on startup (User)",
+    "settingName": "Action to take on startup (User) (Currently Unavailable)",
     "settingDescription": "",
     "keywords": [
       "RestoreOnStartup_recommended",
@@ -52948,20 +53017,6 @@
       "WSL container"
     ],
     "categoryName": "Windows Subsystem For Linux"
-  },
-  {
-    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken",
-    "settingName": "The enrollment token of cloud policy (User)",
-    "settingDescription": "This policy lets you specify the enrollment token that Microsoft Edge uses to register with the Microsoft Edge management service and download the policies associated with that enrollment.\n\nMicrosoft Edge management service in the Microsoft 365 admin center provides a cloud-based management experience for configuring and deploying Microsoft Edge policies to managed users and devices.\n\nIf you enable this policy, Microsoft Edge attempts to use the specified enrollment token to register with the Microsoft Edge management service and download the published policies. The registration is performed for the device, so the downloaded policies apply to the browser without requiring a user to sign in.\n\nIf you disable or don't configure this policy, Microsoft Edge doesn't register with the Microsoft Edge management service. This prevents new registrations only. Browsers that already registered stay enrolled and continue to download policies, because the credential issued during registration takes precedence over the enrollment token.\n\nTo stop managing a browser that's already enrolled, remove or reset its device record in the Microsoft Edge management service. If the device record is removed, the browser stops downloading policies and doesn't register again on its own. If the device record is reset, the browser registers again the next time it starts, as long as this policy is still set to a valid enrollment token.\n\nChanges to this policy take effect only after Microsoft Edge is restarted.\n\nThis policy can only be set as a platform policy.\n\nExample value: AQIDBAUGBwgJCgsMDQ4PEBESExQVFhcYGRobHB0eHyAh",
-    "keywords": [
-      "CloudManagementEnrollmentToken",
-      "The enrollment token of cloud policy",
-      "\\Microsoft Edge",
-      "Both",
-      "Software\\Policies\\Microsoft\\Edge",
-      "Microsoft Edge"
-    ],
-    "categoryName": "Microsoft Edge"
   },
   {
     "settingId": "com.microsoft.edge.mamedgeappconfigsettings.screencaptureallowedbyorigins",
@@ -59913,6 +59968,20 @@
     "categoryName": "Microsoft Edge - Default Settings (users can override)"
   },
   {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken",
+    "settingName": "The enrollment token of cloud policy (User)",
+    "settingDescription": "This policy lets you specify the enrollment token that Microsoft Edge uses to register with the Microsoft Edge management service and download the policies associated with that enrollment.\n\nMicrosoft Edge management service in the Microsoft 365 admin center provides a cloud-based management experience for configuring and deploying Microsoft Edge policies to managed users and devices.\n\nIf you enable this policy, Microsoft Edge attempts to use the specified enrollment token to register with the Microsoft Edge management service and download the published policies. The registration is performed for the device, so the downloaded policies apply to the browser without requiring a user to sign in.\n\nIf you disable or don't configure this policy, Microsoft Edge doesn't register with the Microsoft Edge management service. This prevents new registrations only. Browsers that already registered stay enrolled and continue to download policies, because the credential issued during registration takes precedence over the enrollment token.\n\nTo stop managing a browser that's already enrolled, remove or reset its device record in the Microsoft Edge management service. If the device record is removed, the browser stops downloading policies and doesn't register again on its own. If the device record is reset, the browser registers again the next time it starts, as long as this policy is still set to a valid enrollment token.\n\nChanges to this policy take effect only after Microsoft Edge is restarted.\n\nThis policy can only be set as a platform policy.\n\nExample value: AQIDBAUGBwgJCgsMDQ4PEBESExQVFhcYGRobHB0eHyAh",
+    "keywords": [
+      "CloudManagementEnrollmentToken",
+      "The enrollment token of cloud policy",
+      "\\Microsoft Edge",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
     "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_sendsiteinfotoimproveservices",
     "settingName": "Send site information to improve Microsoft services",
     "settingDescription": "This policy enables sending info about websites visited in Microsoft Edge to Microsoft to improve services like search.\r\n\r\nEnable this policy to send info about websites visited in Microsoft Edge to Microsoft. Disable this policy to not send info about websites visited in Microsoft Edge to Microsoft. In both cases, users can't change or override the setting.\r\n\r\nOn Windows 10, Beta and Stable if this policy is not configured, Microsoft Edge will default to the Windows diagnostic data setting. If this policy is enabled Microsoft Edge will only send info about websites visited in Microsoft Edge if the Windows Diagnostic data setting is set to Full. If this policy is disabled Microsoft Edge will not send info about websites visited. Learn more about Windows Diagnostic data settings: https://go.microsoft.com/fwlink/?linkid=2099569\r\n\r\nOn Windows 10, Canary and Dev channels, this policy controls sending info about websites visited. If this policy is not configured, Microsoft Edge will default to the user’s preference.\r\n\r\nOn Windows 7, 8, and Mac this policy controls sending info about websites visited. If this policy is not configured, Microsoft Edge will default to the user’s preference.",
@@ -59975,7 +60044,7 @@
   {
     "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixavailability",
     "settingName": "Control Remix availability",
-    "settingDescription": "This policy allows your organization to control whether users can pin and use Remix in Microsoft Edge.\n\nIf you set this policy to 'Disabled', Remix is unavailable. The Remix setting is disabled, Remix isn't shown on the toolbar, and users can't launch Remix from another entry point.\n\nIf you set this policy to 'Force enabled', Remix is available. The Remix setting is enabled and pinned to the toolbar. Users can't disable or remove it from the toolbar.\n\nUnlike availability policies that expose a 'User controlled' value, this policy uses the unconfigured state for user choice.\n\nIf you don't configure this policy, users can choose whether Remix is pinned to the toolbar.\n\nPolicy options mapping:\n\n* Disabled (0) = Disable Remix\n\n* ForceEnabled (1) = Force Enable Remix\n\nUse the preceding information when configuring this policy.",
+    "settingDescription": "This policy allows your organization to control whether users can pin and use Remix in Microsoft Edge.\n\nIf you set this policy to 'Disabled', Remix is unavailable. The Remix setting is disabled, Remix isn't shown on the toolbar, and users can't launch Remix from another entry point.\n\nIf you set this policy to 'Force enabled', Remix is available. The Remix setting is enabled and pinned to the toolbar. Users can't disable or remove it from the toolbar.\n\nUnlike availability policies that expose a 'User controlled' value, this policy uses the unconfigured state for user choice.\n\nIf you don't configure this policy, users can choose whether Remix is pinned to the toolbar.\n\nWhen Remix is available, RemixDomainBlocklist, RemixCustomRemixesAllowed, and RemixBulkExtractionAllowed can impose additional predefined restrictions. These policies can't enable Remix when this policy disables it or change baseline Remix system safeguards.\n\nPolicy options mapping:\n\n* Disabled (0) = Disable Remix\n\n* ForceEnabled (1) = Force Enable Remix\n\nUse the preceding information when configuring this policy.",
     "keywords": [
       "RemixAvailability",
       "Control Remix availability",
@@ -72550,7 +72619,7 @@
   {
     "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~network_httpheaderinjection",
     "settingName": "Configure HTTP Header Injection for specific URL patterns",
-    "settingDescription": "This policy lets you define rules that inject custom HTTP headers into web requests matching specific URL patterns. Headers injected by this policy take precedence over headers already present in the request and over modifications made by users or extensions.\n\nA common use case for this policy is enforcing tenant access controls by injecting custom headers (for example, X-Tenant-ID).\n\nThe policy accepts a list of Rules. Each Rule contains:\n\n* patterns: A list of URL patterns to match. For information about URL pattern format, see https://go.microsoft.com/fwlink/?linkid=2095322.\n\n* headers: A list of header objects to inject. Each object contains:\n\n* name: The name of the header to inject.\n\n* value: The value of the header to inject.\n\nIf multiple rules match a request, headers from all matching rules are applied. If multiple matching rules specify the same header name, the header from the most specific URL pattern is applied. If multiple matching patterns are equally specific, the header from the rule that appears last in the list is applied.\n\nHeader names must comply with RFC 2616 (https://www.rfc-editor.org/rfc/rfc2616). Header values must not contain NUL, CR, or LF characters. Individual headers can't exceed 8 KB. Invalid headers and URL patterns are ignored.\n\nThis policy supports a maximum of 500 URL patterns across all rules. Each rule can contain up to 20 headers. URL patterns and headers that exceed these limits are ignored.\n\nExample value:\n\n[\n  {\n    \"patterns\": [\n      \"example.com\",\n      \".example.org\"\n    ],\n    \"headers\": [\n      {\n        \"name\": \"X-Tenant-ID\",\n        \"value\": \"123456\"\n      },\n      {\n        \"name\": \"X-Custom-Header\",\n        \"value\": \"CustomValue\"\n      }\n    ]\n  }\n]",
+    "settingDescription": "This policy lets you define rules that inject custom HTTP headers into web requests matching specific URL patterns. Headers injected by this policy take precedence over headers already present in the request and over modifications made by users or extensions.\n\nIf you configure this policy, matching requests use the headers specified in the rules. If you don't configure this policy or configure an empty list, no custom headers are injected by this policy.\n\nA common use case for this policy is enforcing tenant access controls by injecting custom headers (for example, X-Tenant-ID).\n\nThe policy accepts a list of Rules. Each Rule contains:\n\n* patterns: A list of URL patterns to match. For information about URL pattern format, see https://go.microsoft.com/fwlink/?linkid=2095322.\n\n* headers: A list of header objects to inject. Each object contains:\n\n* name: The name of the header to inject.\n\n* value: The value of the header to inject.\n\nIf multiple rules match a request, headers from all matching rules are applied. If multiple matching rules specify the same header name, the header from the most specific URL pattern is applied. If multiple matching patterns are equally specific, the header from the rule that appears last in the list is applied.\n\nHeader names must comply with RFC 2616 (https://www.rfc-editor.org/rfc/rfc2616). Header values must not contain NUL, CR, or LF characters. Individual headers can't exceed 8 KB. Invalid headers and URL patterns are ignored.\n\nThis policy supports a maximum of 500 URL patterns across all rules. Each rule can contain up to 20 headers. URL patterns and headers that exceed these limits are ignored.\n\nNote: If a URL pattern matches unencrypted schemes (http://, ws://, or when the scheme is omitted), the configured headers might be transmitted in plain text over an unencrypted channel and may be exposed to network observers. To protect sensitive or identifying header values, restrict URL patterns to encrypted schemes (https:// or wss://).\n\nExample value:\n\n[\n  {\n    \"patterns\": [\n      \"https://example.com\",\n      \"https://.example.org\"\n    ],\n    \"headers\": [\n      {\n        \"name\": \"X-Tenant-ID\",\n        \"value\": \"123456\"\n      },\n      {\n        \"name\": \"X-Custom-Header\",\n        \"value\": \"CustomValue\"\n      }\n    ]\n  }\n]",
     "keywords": [
       "HttpHeaderInjection",
       "Configure HTTP Header Injection for specific URL patterns",
@@ -78038,18 +78107,6 @@
       "Advanced"
     ],
     "categoryName": "Microsoft Word 2016"
-  },
-  {
-    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken_cloudmanagementenrollmenttoken",
-    "settingName": "The enrollment token of cloud policy",
-    "settingDescription": "",
-    "keywords": [
-      "CloudManagementEnrollmentToken",
-      "The enrollment token of cloud policy",
-      "\\Microsoft Edge",
-      "Microsoft Edge"
-    ],
-    "categoryName": "Microsoft Edge"
   },
   {
     "settingId": "com.microsoft.edge.mamedgeappconfigsettings.managedsearchengines_recommended",
@@ -84843,7 +84900,7 @@
   },
   {
     "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~startup_restoreonstartup",
-    "settingName": "Action to take on Microsoft Edge startup",
+    "settingName": "Action to take on Microsoft Edge startup (Currently Unavailable)",
     "settingDescription": "Specify how Microsoft Edge behaves when it starts.\r\n\r\nIf you want a new tab to always open on startup, choose 'Open new tab' (5).\r\n\r\nIf you want to reopen URLs that were open the last time Microsoft Edge closed, choose 'Restore the last session' (1). The browsing session will be restored as it was. Note that this option disables some settings that rely on sessions or that perform actions on exit (such as Clear browsing data on exit or session-only cookies).\r\n\r\nIf you want to open a specific set of URLs, choose 'Open a list of URLs' (4).\r\n\r\nDisabling this setting is equivalent to leaving it not configured. Users will be able to change it in Microsoft Edge.\r\n\r\nThis policy is available only on Windows instances that are joined to a Microsoft Active Directory domain or Windows 10 Pro or Enterprise instances enrolled for device management.\r\n\r\n* 1 = Restore the last session\r\n\r\n* 4 = Open a list of URLs\r\n\r\n* 5 = Open a new tab",
     "keywords": [
       "RestoreOnStartup",
@@ -84959,6 +85016,18 @@
       "Content settings",
       "Both",
       "Software\\Policies\\Microsoft\\Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken_cloudmanagementenrollmenttoken",
+    "settingName": "The enrollment token of cloud policy",
+    "settingDescription": "",
+    "keywords": [
+      "CloudManagementEnrollmentToken",
+      "The enrollment token of cloud policy",
+      "\\Microsoft Edge",
+      "Microsoft Edge"
     ],
     "categoryName": "Microsoft Edge"
   },
@@ -86693,7 +86762,7 @@
   },
   {
     "settingId": "user_vendor_msft_policy_config_microsoft_edgev93~policy~microsoft_edge~passwordmanager_primarypasswordsetting",
-    "settingName": "Configures a setting that asks users to enter their device password while using password autofill (User)",
+    "settingName": "Configures a setting that asks users to enter their device password while using password autofill (User) (Currently Unavailable)",
     "settingDescription": "The feature helps users add an additional layer of privacy to their online accounts by requiring device authentication (as a way of confirming the user's identity) before the saved password is auto-filled into a web form. This ensures that non-authorized persons can't use saved passwords for autofill. Note that this feature does not protect against locally-running malware.\r\n\r\nThis group policy configures the radio button selector that enables this feature for users. It also has a frequency control where users can specify how often they would like to be prompted for authentication.\r\n\r\nIf you set this policy to 'Automatically', disable this policy, or don't configure this policy, autofill will not have any authentication flow.\r\n\r\nIf you set this policy to 'WithDevicePassword', users will have to enter their device password (or preferred mode of authentication under Windows) to prove their identity before their password is auto filled. Authentication modes include Windows Hello, PIN, face recognition, or fingerprint. The frequency for authentication prompt will be set to 'Ask permission once per browsing session' by default. However, users can change it to the other option, which is 'Always ask permission'.\r\n\r\nIf you set this policy to 'WithCustomPrimaryPassword', users will be asked to create their custom password and then to be redirected to Settings. After the custom password is set, users can authenticate themselves using the custom password and their passwords will get auto-filled after successful authentication. The frequency for authentication prompt will be set to 'Ask permission once per browsing session' by default. However, users can change it to the other option, which is 'Always ask permission'.\r\n\r\nIf you set this policy to 'AutofillOff', saved passwords will no longer be suggested for autofill.\r\n\r\nPolicy options mapping:\r\n\r\n* Automatically (0) = Automatically\r\n\r\n* WithDevicePassword (1) = With device password\r\n\r\n* WithCustomPrimaryPassword (2) = With custom primary password\r\n\r\n* AutofillOff (3) = Autofill off\r\n\r\nUse the preceding information when configuring this policy.",
     "keywords": [
       "PrimaryPasswordSetting",
@@ -90745,32 +90814,6 @@
       "Display"
     ],
     "categoryName": "Microsoft Word 2016"
-  },
-  {
-    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken_cloudmanagementenrollmenttoken",
-    "settingName": "The enrollment token of cloud policy (User)",
-    "settingDescription": "",
-    "keywords": [
-      "CloudManagementEnrollmentToken",
-      "The enrollment token of cloud policy",
-      "\\Microsoft Edge",
-      "Microsoft Edge"
-    ],
-    "categoryName": "Microsoft Edge"
-  },
-  {
-    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken",
-    "settingName": "The enrollment token of cloud policy",
-    "settingDescription": "This policy lets you specify the enrollment token that Microsoft Edge uses to register with the Microsoft Edge management service and download the policies associated with that enrollment.\n\nMicrosoft Edge management service in the Microsoft 365 admin center provides a cloud-based management experience for configuring and deploying Microsoft Edge policies to managed users and devices.\n\nIf you enable this policy, Microsoft Edge attempts to use the specified enrollment token to register with the Microsoft Edge management service and download the published policies. The registration is performed for the device, so the downloaded policies apply to the browser without requiring a user to sign in.\n\nIf you disable or don't configure this policy, Microsoft Edge doesn't register with the Microsoft Edge management service. This prevents new registrations only. Browsers that already registered stay enrolled and continue to download policies, because the credential issued during registration takes precedence over the enrollment token.\n\nTo stop managing a browser that's already enrolled, remove or reset its device record in the Microsoft Edge management service. If the device record is removed, the browser stops downloading policies and doesn't register again on its own. If the device record is reset, the browser registers again the next time it starts, as long as this policy is still set to a valid enrollment token.\n\nChanges to this policy take effect only after Microsoft Edge is restarted.\n\nThis policy can only be set as a platform policy.\n\nExample value: AQIDBAUGBwgJCgsMDQ4PEBESExQVFhcYGRobHB0eHyAh",
-    "keywords": [
-      "CloudManagementEnrollmentToken",
-      "The enrollment token of cloud policy",
-      "\\Microsoft Edge",
-      "Both",
-      "Software\\Policies\\Microsoft\\Edge",
-      "Microsoft Edge"
-    ],
-    "categoryName": "Microsoft Edge"
   },
   {
     "settingId": "com.microsoft.edge.mamedgeappconfigsettings.loopbacknetworkblockedforurls",
@@ -98245,6 +98288,18 @@
     "categoryName": "Microsoft Edge"
   },
   {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken_cloudmanagementenrollmenttoken",
+    "settingName": "The enrollment token of cloud policy (User)",
+    "settingDescription": "",
+    "keywords": [
+      "CloudManagementEnrollmentToken",
+      "The enrollment token of cloud policy",
+      "\\Microsoft Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
     "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_alwaysopenpdfexternally",
     "settingName": "Always open PDF files externally (User)",
     "settingDescription": "Disables the internal PDF viewer in Microsoft Edge.\r\n\r\nIf you enable this policy Microsoft Edge treats PDF files as downloads and lets users open them with the default application.\r\n\r\nIf you don't configure this policy or disable it, Microsoft Edge will open PDF files (unless the user disables it).",
@@ -98258,7 +98313,7 @@
   },
   {
     "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_recommended~startup_recommended_restoreonstartup_recommended_restoreonstartup",
-    "settingName": "Action to take on startup (Device)",
+    "settingName": "Action to take on startup (Device) (Currently Unavailable)",
     "settingDescription": "",
     "keywords": [
       "RestoreOnStartup_recommended",
@@ -98283,7 +98338,7 @@
   },
   {
     "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_recommended~startup_recommended_restoreonstartup_recommended",
-    "settingName": "Action to take on Microsoft Edge startup",
+    "settingName": "Action to take on Microsoft Edge startup (Currently Unavailable)",
     "settingDescription": "Specify how Microsoft Edge behaves when it starts.\r\n\r\nIf you want a new tab to always open on startup, choose 'Open new tab' (5).\r\n\r\nIf you want to reopen URLs that were open the last time Microsoft Edge closed, choose 'Restore the last session' (1). The browsing session will be restored as it was. Note that this option disables some settings that rely on sessions or that perform actions on exit (such as Clear browsing data on exit or session-only cookies).\r\n\r\nIf you want to open a specific set of URLs, choose 'Open a list of URLs' (4).\r\n\r\nDisabling this setting is equivalent to leaving it not configured. Users will be able to change it in Microsoft Edge.\r\n\r\nThis policy is available only on Windows instances that are joined to a Microsoft Active Directory domain or Windows 10 Pro or Enterprise instances enrolled for device management.\r\n\r\n* 1 = Restore the last session\r\n\r\n* 4 = Open a list of URLs\r\n\r\n* 5 = Open a new tab",
     "keywords": [
       "RestoreOnStartup_recommended",
@@ -98435,6 +98490,20 @@
       "Content settings",
       "Both",
       "Software\\Policies\\Microsoft\\Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_cloudmanagementenrollmenttoken",
+    "settingName": "The enrollment token of cloud policy",
+    "settingDescription": "This policy lets you specify the enrollment token that Microsoft Edge uses to register with the Microsoft Edge management service and download the policies associated with that enrollment.\n\nMicrosoft Edge management service in the Microsoft 365 admin center provides a cloud-based management experience for configuring and deploying Microsoft Edge policies to managed users and devices.\n\nIf you enable this policy, Microsoft Edge attempts to use the specified enrollment token to register with the Microsoft Edge management service and download the published policies. The registration is performed for the device, so the downloaded policies apply to the browser without requiring a user to sign in.\n\nIf you disable or don't configure this policy, Microsoft Edge doesn't register with the Microsoft Edge management service. This prevents new registrations only. Browsers that already registered stay enrolled and continue to download policies, because the credential issued during registration takes precedence over the enrollment token.\n\nTo stop managing a browser that's already enrolled, remove or reset its device record in the Microsoft Edge management service. If the device record is removed, the browser stops downloading policies and doesn't register again on its own. If the device record is reset, the browser registers again the next time it starts, as long as this policy is still set to a valid enrollment token.\n\nChanges to this policy take effect only after Microsoft Edge is restarted.\n\nThis policy can only be set as a platform policy.\n\nExample value: AQIDBAUGBwgJCgsMDQ4PEBESExQVFhcYGRobHB0eHyAh",
+    "keywords": [
+      "CloudManagementEnrollmentToken",
+      "The enrollment token of cloud policy",
+      "\\Microsoft Edge",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Microsoft Edge"
     ],
     "categoryName": "Microsoft Edge"
   },
@@ -103567,20 +103636,6 @@
       "Windows Subsystem For Linux"
     ],
     "categoryName": "Windows Subsystem For Linux"
-  },
-  {
-    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~httpauthentication_allhttpauthschemesallowedforproxies",
-    "settingName": "List of proxy servers that allow all HTTP authentication schemes",
-    "settingDescription": "Set this policy to specify which proxy servers allow all the HTTP authentication schemes Microsoft Edge supports, regardless of the 'AuthSchemes' (Supported authentication schemes) policy.\n\nFormat the proxy server pattern according to the URL blocklist filter format (https://go.microsoft.com/fwlink/?linkid=2095322). Up to 1,000 exceptions can be defined. Invalid patterns are ignored.\nWildcards are allowed for the host component (for example, '*:8080' matches all proxies on port 8080). A hostname (for example, 'proxy.example.com') also matches its subdomains. To match a host exactly and exclude its subdomains, prepend it with a dot (for example, '.proxy.example.com').\n\nIf you configure this policy with an empty list, no exceptions apply to proxy authentication.\n\nIf you don't configure this policy, in versions earlier than 161, exceptions in 'AllHttpAuthSchemesAllowedForOrigins' (List of origins that allow all HTTP authentication) also apply to proxy authentication. Starting in version 161, those exceptions don't apply to proxy authentication.\n\nFor proxy servers that match an applicable exception, all supported HTTP authentication schemes are allowed. For proxy servers that don't match an applicable exception, only the schemes specified in 'AuthSchemes' are supported. If that policy isn't configured, the default schemes are supported instead.\n\nExample value:\n\nhttps://proxy.example.com:8443\nproxy.example.com:8080\n*.corp.example.com:8080",
-    "keywords": [
-      "AllHttpAuthSchemesAllowedForProxies",
-      "List of proxy servers that allow all HTTP authentication schemes",
-      "\\Microsoft Edge\\HTTP authentication",
-      "Both",
-      "Software\\Policies\\Microsoft\\Edge",
-      "HTTP authentication"
-    ],
-    "categoryName": "Microsoft Edge"
   },
   {
     "settingId": "com.microsoft.edge.mamedgeappconfigsettings.autolaunchprotocolsfromorigins",
@@ -109735,7 +109790,7 @@
   {
     "settingId": "device_vendor_msft_defender_configuration_deploymentchannel",
     "settingName": "Deployment Channel",
-    "settingDescription": "Enable this policy to specify when devices receive Microsoft Defender binary updates based on the chosen deployment channel rollout.",
+    "settingDescription": "Enable this policy to specify when devices receive Microsoft Defender binary updates based on the chosen deployment channel rollout. If you don't configure this policy, devices are added to the release channel. Microsoft determines whether devices receive updates earlier or later within the release channel. Devices set to the validation channel are the first to receive new monthly binary (platform and engine) updates. The likelihood of new issues occurring is higher, so add only devices with the highest risk tolerance to this channel (recommended for 1% or less of devices in your environment). The release channel is appropriate for most of your production environment. Devices set to the release - early channel are offered updates earliest in the release channel. Devices in the release - fast channel are offered updates later during the gradual release cycle. Devices in the release - broad channel receive updates at the end of the gradual release cycle. Distribute devices across early, fast and broad depending on their risk tolerance. Use devices in the earlier channels to surface issues sooner and avoid impacting the rest of your environment. Devices in the delayed channel are offered updates approximately 48 hours after the devices in the release channel (broad). Use this channel for critical infrastructure and high value assets (~1% or less of devices).",
     "keywords": [
       "Deployment Channel",
       "Defender"
@@ -110832,7 +110887,7 @@
   {
     "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixavailability",
     "settingName": "Control Remix availability (User)",
-    "settingDescription": "This policy allows your organization to control whether users can pin and use Remix in Microsoft Edge.\n\nIf you set this policy to 'Disabled', Remix is unavailable. The Remix setting is disabled, Remix isn't shown on the toolbar, and users can't launch Remix from another entry point.\n\nIf you set this policy to 'Force enabled', Remix is available. The Remix setting is enabled and pinned to the toolbar. Users can't disable or remove it from the toolbar.\n\nUnlike availability policies that expose a 'User controlled' value, this policy uses the unconfigured state for user choice.\n\nIf you don't configure this policy, users can choose whether Remix is pinned to the toolbar.\n\nPolicy options mapping:\n\n* Disabled (0) = Disable Remix\n\n* ForceEnabled (1) = Force Enable Remix\n\nUse the preceding information when configuring this policy.",
+    "settingDescription": "This policy allows your organization to control whether users can pin and use Remix in Microsoft Edge.\n\nIf you set this policy to 'Disabled', Remix is unavailable. The Remix setting is disabled, Remix isn't shown on the toolbar, and users can't launch Remix from another entry point.\n\nIf you set this policy to 'Force enabled', Remix is available. The Remix setting is enabled and pinned to the toolbar. Users can't disable or remove it from the toolbar.\n\nUnlike availability policies that expose a 'User controlled' value, this policy uses the unconfigured state for user choice.\n\nIf you don't configure this policy, users can choose whether Remix is pinned to the toolbar.\n\nWhen Remix is available, RemixDomainBlocklist, RemixCustomRemixesAllowed, and RemixBulkExtractionAllowed can impose additional predefined restrictions. These policies can't enable Remix when this policy disables it or change baseline Remix system safeguards.\n\nPolicy options mapping:\n\n* Disabled (0) = Disable Remix\n\n* ForceEnabled (1) = Force Enable Remix\n\nUse the preceding information when configuring this policy.",
     "keywords": [
       "RemixAvailability",
       "Control Remix availability",
@@ -110855,6 +110910,20 @@
       "Content settings",
       "Both",
       "Software\\Policies\\Microsoft\\Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~httpauthentication_allhttpauthschemesallowedforproxies",
+    "settingName": "List of proxy servers that allow all HTTP authentication schemes",
+    "settingDescription": "Set this policy to specify which proxy servers allow all the HTTP authentication schemes Microsoft Edge supports, regardless of the 'AuthSchemes' (Supported authentication schemes) policy.\n\nFormat the proxy server pattern according to the URL blocklist filter format (https://go.microsoft.com/fwlink/?linkid=2095322). Up to 1,000 exceptions can be defined. Invalid patterns are ignored.\nWildcards are allowed for the host component (for example, '*:8080' matches all proxies on port 8080). A hostname (for example, 'proxy.example.com') also matches its subdomains. To match a host exactly and exclude its subdomains, prepend it with a dot (for example, '.proxy.example.com').\n\nIf you configure this policy with an empty list, no exceptions apply to proxy authentication.\n\nIf you don't configure this policy, in versions earlier than 161, exceptions in 'AllHttpAuthSchemesAllowedForOrigins' (List of origins that allow all HTTP authentication) also apply to proxy authentication. Starting in version 161, those exceptions don't apply to proxy authentication.\n\nFor proxy servers that match an applicable exception, all supported HTTP authentication schemes are allowed. For proxy servers that don't match an applicable exception, only the schemes specified in 'AuthSchemes' are supported. If that policy isn't configured, the default schemes are supported instead.\n\nExample value:\n\nhttps://proxy.example.com:8443\nproxy.example.com:8080\n*.corp.example.com:8080",
+    "keywords": [
+      "AllHttpAuthSchemesAllowedForProxies",
+      "List of proxy servers that allow all HTTP authentication schemes",
+      "\\Microsoft Edge\\HTTP authentication",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "HTTP authentication"
     ],
     "categoryName": "Microsoft Edge"
   },
@@ -116602,16 +116671,15 @@
     "categoryName": "Windows Subsystem For Linux"
   },
   {
-    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability",
-    "settingName": "Control Blueprint GWA availability",
-    "settingDescription": "This policy controls whether users can send tab content to Copilot to create apps with GenerateWebApp (GWA) in Microsoft Edge.\n\nIf you set this policy to 0 ('Unavailable'), GWA entry points are hidden and users can't use this feature.\n\nIf you set this policy to 1 ('Available'), GWA is available when the feature is enabled and the user's profile is eligible.\n\nIf you don't configure this policy or set it to an unsupported value, GWA follows the Connected Feature Control (CFC) policies. It remains available when EdgeConnectedFeatureControl is unconfigured or set to Off (0), Basic (1), or Balanced (2). It is unavailable when EdgeConnectedFeatureControlStrict is enabled.\n\nA supported, explicitly configured value for this policy takes precedence over CFC for GWA. This policy doesn't override feature availability or sign-in requirements and doesn't control the Remix toolbar button.\n\n* 0 = GenerateWebApp (GWA) is unavailable\n\n* 1 = GenerateWebApp (GWA) is available for eligible users\n\nPolicy options mapping:\n\n* BlueprintGWAUnavailable (0) = GenerateWebApp (GWA) is unavailable\n\n* BlueprintGWAAvailable (1) = GenerateWebApp (GWA) is available for eligible users\n\nUse the preceding information when configuring this policy.",
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixdomainblocklist_remixdomainblocklistdesc",
+    "settingName": "Block Remix on specified domains",
+    "settingDescription": "",
     "keywords": [
-      "BlueprintGWAAvailability",
-      "Control Blueprint GWA availability",
-      "\\Microsoft Edge",
-      "Both",
-      "Software\\Policies\\Microsoft\\Edge",
-      "Microsoft Edge"
+      "RemixDomainBlocklist",
+      "Block Remix on specified domains",
+      "\\Microsoft Edge\\Remix settings",
+      "Microsoft Edge\\Remix settings",
+      "Remix settings"
     ],
     "categoryName": "Microsoft Edge"
   },
@@ -123721,6 +123789,20 @@
     "categoryName": "Microsoft Edge"
   },
   {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability",
+    "settingName": "Control Blueprint GWA availability",
+    "settingDescription": "This policy controls whether users can send tab content to Copilot to create apps with GenerateWebApp (GWA) in Microsoft Edge.\n\nIf you set this policy to 0 ('Unavailable'), GWA entry points are hidden and users can't use this feature.\n\nIf you set this policy to 1 ('Available'), GWA is available when the feature is enabled and the user's profile is eligible.\n\nIf you don't configure this policy or set it to an unsupported value, GWA follows the Connected Feature Control (CFC) policies. It remains available when EdgeConnectedFeatureControl is unconfigured or set to Off (0), Basic (1), or Balanced (2). It is unavailable when EdgeConnectedFeatureControlStrict is enabled.\n\nA supported, explicitly configured value for this policy takes precedence over CFC for GWA. This policy doesn't override feature availability or sign-in requirements and doesn't control the Remix toolbar button.\n\n* 0 = GenerateWebApp (GWA) is unavailable\n\n* 1 = GenerateWebApp (GWA) is available for eligible users\n\nPolicy options mapping:\n\n* BlueprintGWAUnavailable (0) = GenerateWebApp (GWA) is unavailable\n\n* BlueprintGWAAvailable (1) = GenerateWebApp (GWA) is available for eligible users\n\nUse the preceding information when configuring this policy.",
+    "keywords": [
+      "BlueprintGWAAvailability",
+      "Control Blueprint GWA availability",
+      "\\Microsoft Edge",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
     "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_networkpredictionoptions_networkpredictionoptions",
     "settingName": "Enable network prediction (Device)",
     "settingDescription": "",
@@ -125213,7 +125295,7 @@
   },
   {
     "settingId": "user_vendor_msft_policy_config_microsoft_edgev86~policy~microsoft_edge_diagnosticdata",
-    "settingName": "Send required and optional diagnostic data about browser usage (User)",
+    "settingName": "Send required and optional diagnostic data about browser usage (User) (Currently Unavailable)",
     "settingDescription": "This policy controls sending required and optional diagnostic data about browser usage to Microsoft.\r\n\r\nRequired diagnostic data is collected to keep Microsoft Edge secure, up to date and performing as expected.\r\n\r\nOptional diagnostic data includes data about how you use the browser, websites you visit and crash reports to Microsoft for product and service improvement.\r\n\r\nUp to version 121, this policy is not supported on Windows 10 devices. To control this data collection on Windows 10 for 121 and previous, IT admins must use the Windows diagnostic data group policy. This policy will either be 'Allow Telemetry' or 'Allow Diagnostic Data', depending on the version of Windows. Learn more about Windows 10 diagnostic data collection: https://go.microsoft.com/fwlink/?linkid=2099569\r\n\r\nFor version 122 and later, this policy is supported on Windows 10 devices to allow controlling Microsoft Edge data collection separately from Windows 10 diagnostics data collection.\r\n\r\nUse one of the following settings to configure this policy:\r\n\r\n'Off' turns off required and optional diagnostic data collection. This option is not recommended.\r\n\r\n'RequiredData' sends required diagnostic data but turns off optional diagnostic data collection. Microsoft Edge will send required diagnostic data to keep Microsoft Edge secure, up to date and performing as expected.\r\n\r\n'OptionalData' sends optional diagnostic data includes data about browser usage, websites that are visited, crash reports sent to Microsoft for product and service improvement.\r\n\r\nOn Windows 7/macOS, this policy controls sending required and optional data to Microsoft.\r\n\r\nIf you don't configure this policy or disable it, Microsoft Edge will default to the user's preference.\r\n\r\nPolicy options mapping:\r\n\r\n* Off (0) = Off (Not recommended)\r\n\r\n* RequiredData (1) = Required data\r\n\r\n* OptionalData (2) = Optional data\r\n\r\nUse the preceding information when configuring this policy.",
     "keywords": [
       "DiagnosticData",
@@ -125250,7 +125332,7 @@
   },
   {
     "settingId": "device_vendor_msft_policy_config_microsoft_edgev86~policy~microsoft_edge_diagnosticdata",
-    "settingName": "Send required and optional diagnostic data about browser usage",
+    "settingName": "Send required and optional diagnostic data about browser usage (Currently Unavailable)",
     "settingDescription": "This policy controls sending required and optional diagnostic data about browser usage to Microsoft.\r\n\r\nRequired diagnostic data is collected to keep Microsoft Edge secure, up to date and performing as expected.\r\n\r\nOptional diagnostic data includes data about how you use the browser, websites you visit and crash reports to Microsoft for product and service improvement.\r\n\r\nUp to version 121, this policy is not supported on Windows 10 devices. To control this data collection on Windows 10 for 121 and previous, IT admins must use the Windows diagnostic data group policy. This policy will either be 'Allow Telemetry' or 'Allow Diagnostic Data', depending on the version of Windows. Learn more about Windows 10 diagnostic data collection: https://go.microsoft.com/fwlink/?linkid=2099569\r\n\r\nFor version 122 and later, this policy is supported on Windows 10 devices to allow controlling Microsoft Edge data collection separately from Windows 10 diagnostics data collection.\r\n\r\nUse one of the following settings to configure this policy:\r\n\r\n'Off' turns off required and optional diagnostic data collection. This option is not recommended.\r\n\r\n'RequiredData' sends required diagnostic data but turns off optional diagnostic data collection. Microsoft Edge will send required diagnostic data to keep Microsoft Edge secure, up to date and performing as expected.\r\n\r\n'OptionalData' sends optional diagnostic data includes data about browser usage, websites that are visited, crash reports sent to Microsoft for product and service improvement.\r\n\r\nOn Windows 7/macOS, this policy controls sending required and optional data to Microsoft.\r\n\r\nIf you don't configure this policy or disable it, Microsoft Edge will default to the user's preference.\r\n\r\nPolicy options mapping:\r\n\r\n* Off (0) = Off (Not recommended)\r\n\r\n* RequiredData (1) = Required data\r\n\r\n* OptionalData (2) = Optional data\r\n\r\nUse the preceding information when configuring this policy.",
     "keywords": [
       "DiagnosticData",
@@ -129542,6 +129624,47 @@
       "Windows Subsystem For Linux"
     ],
     "categoryName": "Windows Subsystem For Linux"
+  },
+  {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixbulkextractionallowed",
+    "settingName": "Allow bulk extraction in Custom Remixes",
+    "settingDescription": "This policy allows your organization to control whether users can perform bulk extraction of page content, including images and links, with Custom Remixes in Microsoft Edge.\n\nIf you enable this policy, Custom Remixes can perform bulk extraction, subject to baseline Remix system safeguards.\n\nIf you disable this policy, requests to generate Custom Remixes that perform bulk extraction are blocked. Users see a message that their organization has blocked the action.\n\nThis policy applies only to Custom Remix generation. It doesn't prevent previously saved Custom Remixes from running or require them to be regenerated. Appearance Remix isn't affected.\n\nIf you don't configure this policy, no additional restriction on bulk extraction is applied.\n\nThis policy doesn't enable Remix when RemixAvailability disables it, allow Custom Remixes when RemixCustomRemixesAllowed disables them, or override RemixDomainBlocklist. Baseline Remix system safeguards are always enforced. Organizations can't use this policy to change those safeguards or author custom rules.",
+    "keywords": [
+      "RemixBulkExtractionAllowed",
+      "Allow bulk extraction in Custom Remixes",
+      "\\Microsoft Edge\\Remix settings",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Remix settings"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixdomainblocklist_remixdomainblocklistdesc",
+    "settingName": "Block Remix on specified domains (User)",
+    "settingDescription": "",
+    "keywords": [
+      "RemixDomainBlocklist",
+      "Block Remix on specified domains",
+      "\\Microsoft Edge\\Remix settings",
+      "Microsoft Edge\\Remix settings",
+      "Remix settings"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixdomainblocklist",
+    "settingName": "Block Remix on specified domains (User)",
+    "settingDescription": "This policy allows your organization to control where users can create and use Remix in Microsoft Edge.\n\nIf you configure this policy, Custom and Appearance Remixes are unavailable on pages matching the specified domains. Saved remixes can't run automatically on those pages.\n\nSpecify a list of domain names. Each list entry can contain multiple domains separated by commas or semicolons. Leading and trailing whitespace is ignored.\n\nA domain or a pattern such as '*.contoso.com' matches that domain and its subdomains. The pattern '*' matches all domains. Matching isn't case-sensitive and doesn't match unrelated domains with a similar suffix. Full URLs, paths, and regular expressions aren't supported.\n\nIf the list includes a hostname or hostname pattern, Remix is also unavailable on all pages whose URLs use an IPv4 or IPv6 address. This safeguard prevents users from bypassing domain restrictions by using an IP address.\n\nIf any domain pattern is invalid, the entire list is rejected, including otherwise valid domains.\n\nIf you don't configure this policy or configure an empty list, no additional domain restrictions are applied.\n\nThis policy doesn't enable Remix when RemixAvailability disables it. Domain restrictions apply regardless of RemixCustomRemixesAllowed and RemixBulkExtractionAllowed. Baseline Remix system safeguards are always enforced and can't be changed by this policy.\n\nExample value:\n\ncontoso.com\n*.fabrikam.com;example.net",
+    "keywords": [
+      "RemixDomainBlocklist",
+      "Block Remix on specified domains",
+      "\\Microsoft Edge\\Remix settings",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Remix settings"
+    ],
+    "categoryName": "Microsoft Edge"
   },
   {
     "settingId": "com.microsoft.edge.mamedgeappconfigsettings.defaultsearchprovidersearchurl",
@@ -138170,7 +138293,7 @@
   },
   {
     "settingId": "user_vendor_msft_policy_config_microsoft_edgev93~policy~microsoft_edge~passwordmanager_primarypasswordsetting_primarypasswordsetting",
-    "settingName": "Configures a setting that asks users to enter their device password while using password autofill (User)",
+    "settingName": "Configures a setting that asks users to enter their device password while using password autofill (User) (Currently Unavailable)",
     "settingDescription": "",
     "keywords": [
       "PrimaryPasswordSetting",
@@ -142231,6 +142354,20 @@
       "Windows Subsystem For Linux"
     ],
     "categoryName": "Windows Subsystem For Linux"
+  },
+  {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixdomainblocklist",
+    "settingName": "Block Remix on specified domains",
+    "settingDescription": "This policy allows your organization to control where users can create and use Remix in Microsoft Edge.\n\nIf you configure this policy, Custom and Appearance Remixes are unavailable on pages matching the specified domains. Saved remixes can't run automatically on those pages.\n\nSpecify a list of domain names. Each list entry can contain multiple domains separated by commas or semicolons. Leading and trailing whitespace is ignored.\n\nA domain or a pattern such as '*.contoso.com' matches that domain and its subdomains. The pattern '*' matches all domains. Matching isn't case-sensitive and doesn't match unrelated domains with a similar suffix. Full URLs, paths, and regular expressions aren't supported.\n\nIf the list includes a hostname or hostname pattern, Remix is also unavailable on all pages whose URLs use an IPv4 or IPv6 address. This safeguard prevents users from bypassing domain restrictions by using an IP address.\n\nIf any domain pattern is invalid, the entire list is rejected, including otherwise valid domains.\n\nIf you don't configure this policy or configure an empty list, no additional domain restrictions are applied.\n\nThis policy doesn't enable Remix when RemixAvailability disables it. Domain restrictions apply regardless of RemixCustomRemixesAllowed and RemixBulkExtractionAllowed. Baseline Remix system safeguards are always enforced and can't be changed by this policy.\n\nExample value:\n\ncontoso.com\n*.fabrikam.com;example.net",
+    "keywords": [
+      "RemixDomainBlocklist",
+      "Block Remix on specified domains",
+      "\\Microsoft Edge\\Remix settings",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Remix settings"
+    ],
+    "categoryName": "Microsoft Edge"
   },
   {
     "settingId": "com.microsoft.edge.mamedgeappconfigsettings.urlallowlist",
@@ -150880,7 +151017,7 @@
   },
   {
     "settingId": "device_vendor_msft_policy_config_microsoft_edgev86~policy~microsoft_edge_diagnosticdata_diagnosticdata",
-    "settingName": "Send required and optional diagnostic data about browser usage (Device)",
+    "settingName": "Send required and optional diagnostic data about browser usage (Device) (Currently Unavailable)",
     "settingDescription": "",
     "keywords": [
       "DiagnosticData",
@@ -155239,17 +155376,19 @@
     "categoryName": "Windows Subsystem For Linux"
   },
   {
-    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~httpauthentication_allhttpauthschemesallowedforproxies_allhttpauthschemesallowedforproxiesdesc",
-    "settingName": "List of proxy servers that allow all HTTP authentication schemes",
-    "settingDescription": "",
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_recommended_spawnntponlasttabcloseenabled_recommended",
+    "settingName": "Keep Microsoft Edge window open when user closes their last tab.",
+    "settingDescription": "Controls whether Microsoft Edge keeps a window open with a new tab when users close its last tab.\n\nThis behavior applies to regular browsing windows, not InPrivate windows or guest sessions. It doesn't apply when the last tab is already a new tab page or when users close the window itself.\n\nIf you enable this policy, eligible windows remain open with a new tab when users close the last tab.\n\nIf you disable this policy, eligible windows don't remain open with a new tab when users close the last tab.\n\nIf you don't configure this policy, closing the last tab closes the window by default. Users can change this behavior in Settings.",
     "keywords": [
-      "AllHttpAuthSchemesAllowedForProxies",
-      "List of proxy servers that allow all HTTP authentication schemes",
-      "\\Microsoft Edge\\HTTP authentication",
-      "Microsoft Edge\\HTTP authentication",
-      "HTTP authentication"
+      "SpawnNtpOnLastTabCloseEnabled_recommended",
+      "Keep Microsoft Edge window open when user closes their last tab.",
+      "\\Microsoft Edge - Default Settings (users can override)",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge\\Recommended",
+      "SpawnNtpOnLastTabCloseEnabled",
+      "Microsoft Edge - Default Settings (users can override)"
     ],
-    "categoryName": "Microsoft Edge"
+    "categoryName": "Microsoft Edge - Default Settings (users can override)"
   },
   {
     "settingId": "com.microsoft.edge.mamedgeappconfigsettings.extensioninstalltypeblocklist",
@@ -163110,6 +163249,19 @@
     "categoryName": "Microsoft Edge"
   },
   {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~httpauthentication_allhttpauthschemesallowedforproxies_allhttpauthschemesallowedforproxiesdesc",
+    "settingName": "List of proxy servers that allow all HTTP authentication schemes",
+    "settingDescription": "",
+    "keywords": [
+      "AllHttpAuthSchemesAllowedForProxies",
+      "List of proxy servers that allow all HTTP authentication schemes",
+      "\\Microsoft Edge\\HTTP authentication",
+      "Microsoft Edge\\HTTP authentication",
+      "HTTP authentication"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
     "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~contentsettings_imagesallowedforurls_imagesallowedforurlsdesc",
     "settingName": "Allow images on these sites (User)",
     "settingDescription": "",
@@ -164537,7 +164689,7 @@
   },
   {
     "settingId": "device_vendor_msft_policy_config_microsoft_edgev93~policy~microsoft_edge~passwordmanager_primarypasswordsetting",
-    "settingName": "Configures a setting that asks users to enter their device password while using password autofill",
+    "settingName": "Configures a setting that asks users to enter their device password while using password autofill (Currently Unavailable)",
     "settingDescription": "The feature helps users add an additional layer of privacy to their online accounts by requiring device authentication (as a way of confirming the user's identity) before the saved password is auto-filled into a web form. This ensures that non-authorized persons can't use saved passwords for autofill. Note that this feature does not protect against locally-running malware.\r\n\r\nThis group policy configures the radio button selector that enables this feature for users. It also has a frequency control where users can specify how often they would like to be prompted for authentication.\r\n\r\nIf you set this policy to 'Automatically', disable this policy, or don't configure this policy, autofill will not have any authentication flow.\r\n\r\nIf you set this policy to 'WithDevicePassword', users will have to enter their device password (or preferred mode of authentication under Windows) to prove their identity before their password is auto filled. Authentication modes include Windows Hello, PIN, face recognition, or fingerprint. The frequency for authentication prompt will be set to 'Ask permission once per browsing session' by default. However, users can change it to the other option, which is 'Always ask permission'.\r\n\r\nIf you set this policy to 'WithCustomPrimaryPassword', users will be asked to create their custom password and then to be redirected to Settings. After the custom password is set, users can authenticate themselves using the custom password and their passwords will get auto-filled after successful authentication. The frequency for authentication prompt will be set to 'Ask permission once per browsing session' by default. However, users can change it to the other option, which is 'Always ask permission'.\r\n\r\nIf you set this policy to 'AutofillOff', saved passwords will no longer be suggested for autofill.\r\n\r\nPolicy options mapping:\r\n\r\n* Automatically (0) = Automatically\r\n\r\n* WithDevicePassword (1) = With device password\r\n\r\n* WithCustomPrimaryPassword (2) = With custom primary password\r\n\r\n* AutofillOff (3) = Autofill off\r\n\r\nUse the preceding information when configuring this policy.",
     "keywords": [
       "PrimaryPasswordSetting",
@@ -168764,14 +168916,43 @@
     "categoryName": "Windows Subsystem For Linux"
   },
   {
-    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability_blueprintgwaavailability",
-    "settingName": "Control Blueprint GWA availability",
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~profile_profilepickeravailability",
+    "settingName": "Profile picker availability (User)",
+    "settingDescription": "This policy controls whether users can open the profile picker in Microsoft Edge. The profile picker lets users choose a profile to open and manage their profiles.\n\nIf you set this policy to true or don't configure it, the profile picker is available.\n\nIf you set this policy to false, the profile picker isn't available. The entry for opening the profile picker is hidden from the profile menu, and the browser skips the profile picker at startup and follows its normal browser startup behavior.\n\nThis policy doesn't prevent users from switching profiles or creating profiles through other available entry points. Other profile policies continue to apply.",
+    "keywords": [
+      "ProfilePickerAvailability",
+      "Profile picker availability",
+      "\\Microsoft Edge\\Profile settings",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Profile settings"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~proxy_enableproxyoverriderulesforallusers",
+    "settingName": "Allow proxy override rules for unaffiliated users",
+    "settingDescription": "When this policy is set to 0 or left unset, the ProxyOverrideRules policy will only be applied at the user scope for affiliated users on a managed browser.\n\nWhen this policy is set to 1, the ProxyOverrideRules policy will be applied at the user scope, even if that user is unaffiliated.",
+    "keywords": [
+      "EnableProxyOverrideRulesForAllUsers",
+      "Allow proxy override rules for unaffiliated users",
+      "\\Microsoft Edge\\Proxy server",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Proxy server"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~proxy_enableproxyoverriderulesforallusers_enableproxyoverriderulesforallusers",
+    "settingName": "Allow proxy override rules for unaffiliated users: (User)",
     "settingDescription": "",
     "keywords": [
-      "BlueprintGWAAvailability",
-      "Control Blueprint GWA availability",
-      "\\Microsoft Edge",
-      "Microsoft Edge"
+      "EnableProxyOverrideRulesForAllUsers",
+      "Allow proxy override rules for unaffiliated users",
+      "\\Microsoft Edge\\Proxy server",
+      "Microsoft Edge\\Proxy server",
+      "Proxy server"
     ],
     "categoryName": "Microsoft Edge"
   },
@@ -176261,6 +176442,18 @@
     "categoryName": "Microsoft Edge"
   },
   {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_blueprintgwaavailability_blueprintgwaavailability",
+    "settingName": "Control Blueprint GWA availability",
+    "settingDescription": "",
+    "keywords": [
+      "BlueprintGWAAvailability",
+      "Control Blueprint GWA availability",
+      "\\Microsoft Edge",
+      "Microsoft Edge"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
     "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_userfeedbackallowed",
     "settingName": "Allow user feedback",
     "settingDescription": "Microsoft Edge uses the Edge Feedback feature (enabled by default) to allow users to send feedback, suggestions or customer surveys and to report any issues with the browser. Also, by default, users can't disable (turn off) the Edge Feedback feature.\r\n\r\nIf you enable this policy or don't configure it, users can invoke Edge Feedback.\r\n\r\nIf you disable this policy, users can't invoke Edge Feedback.",
@@ -182580,27 +182773,33 @@
     "categoryName": "Microsoft Word 2016"
   },
   {
-    "settingId": "device_vendor_msft_defender_configuration_promptevidencecollection",
-    "settingName": "Prompt Evidence Collection",
-    "settingDescription": "Controls collection of AI prompt and inference-response evidence. Managed device policy takes precedence over the tenant-wide preference. Collection also requires MDE P2 and Agent 365 entitlement.",
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~profile_profilepickeravailability",
+    "settingName": "Profile picker availability",
+    "settingDescription": "This policy controls whether users can open the profile picker in Microsoft Edge. The profile picker lets users choose a profile to open and manage their profiles.\n\nIf you set this policy to true or don't configure it, the profile picker is available.\n\nIf you set this policy to false, the profile picker isn't available. The entry for opening the profile picker is hidden from the profile menu, and the browser skips the profile picker at startup and follows its normal browser startup behavior.\n\nThis policy doesn't prevent users from switching profiles or creating profiles through other available entry points. Other profile policies continue to apply.",
     "keywords": [
-      "Prompt Evidence Collection",
-      "Defender"
-    ],
-    "categoryName": "Defender"
-  },
-  {
-    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~httpauthentication_allhttpauthschemesallowedforproxies_allhttpauthschemesallowedforproxiesdesc",
-    "settingName": "List of proxy servers that allow all HTTP authentication schemes (User)",
-    "settingDescription": "",
-    "keywords": [
-      "AllHttpAuthSchemesAllowedForProxies",
-      "List of proxy servers that allow all HTTP authentication schemes",
-      "\\Microsoft Edge\\HTTP authentication",
-      "Microsoft Edge\\HTTP authentication",
-      "HTTP authentication"
+      "ProfilePickerAvailability",
+      "Profile picker availability",
+      "\\Microsoft Edge\\Profile settings",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Profile settings"
     ],
     "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge_recommended_spawnntponlasttabcloseenabled_recommended",
+    "settingName": "Keep Microsoft Edge window open when user closes their last tab. (User)",
+    "settingDescription": "Controls whether Microsoft Edge keeps a window open with a new tab when users close its last tab.\n\nThis behavior applies to regular browsing windows, not InPrivate windows or guest sessions. It doesn't apply when the last tab is already a new tab page or when users close the window itself.\n\nIf you enable this policy, eligible windows remain open with a new tab when users close the last tab.\n\nIf you disable this policy, eligible windows don't remain open with a new tab when users close the last tab.\n\nIf you don't configure this policy, closing the last tab closes the window by default. Users can change this behavior in Settings.",
+    "keywords": [
+      "SpawnNtpOnLastTabCloseEnabled_recommended",
+      "Keep Microsoft Edge window open when user closes their last tab.",
+      "\\Microsoft Edge - Default Settings (users can override)",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge\\Recommended",
+      "SpawnNtpOnLastTabCloseEnabled",
+      "Microsoft Edge - Default Settings (users can override)"
+    ],
+    "categoryName": "Microsoft Edge - Default Settings (users can override)"
   },
   {
     "settingId": "com.microsoft.edge.mamedgeappconfigsettings.adssettingforintrusiveadssites",
@@ -189060,6 +189259,16 @@
     "categoryName": "Defender"
   },
   {
+    "settingId": "device_vendor_msft_defender_configuration_promptevidencecollection",
+    "settingName": "Prompt Evidence Collection",
+    "settingDescription": "Controls collection of AI prompt and inference-response evidence. Managed device policy takes precedence over the tenant-wide preference. Collection also requires MDE P2 and Agent 365 entitlement.",
+    "keywords": [
+      "Prompt Evidence Collection",
+      "Defender"
+    ],
+    "categoryName": "Defender"
+  },
+  {
     "settingId": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockrebootingmachineinsafemode",
     "settingName": "Block rebooting machine in Safe Mode",
     "settingDescription": "This rule blocks attempts of restarting a machine in SAFE mode.",
@@ -190074,6 +190283,19 @@
       "\\Microsoft Edge\\Remix settings",
       "Microsoft Edge\\Remix settings",
       "Remix settings"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~httpauthentication_allhttpauthschemesallowedforproxies_allhttpauthschemesallowedforproxiesdesc",
+    "settingName": "List of proxy servers that allow all HTTP authentication schemes (User)",
+    "settingDescription": "",
+    "keywords": [
+      "AllHttpAuthSchemesAllowedForProxies",
+      "List of proxy servers that allow all HTTP authentication schemes",
+      "\\Microsoft Edge\\HTTP authentication",
+      "Microsoft Edge\\HTTP authentication",
+      "HTTP authentication"
     ],
     "categoryName": "Microsoft Edge"
   },
@@ -191235,7 +191457,7 @@
   },
   {
     "settingId": "user_vendor_msft_policy_config_microsoft_edgev86~policy~microsoft_edge_diagnosticdata_diagnosticdata",
-    "settingName": "Send required and optional diagnostic data about browser usage (User)",
+    "settingName": "Send required and optional diagnostic data about browser usage (User) (Currently Unavailable)",
     "settingDescription": "",
     "keywords": [
       "DiagnosticData",
@@ -191439,7 +191661,7 @@
   },
   {
     "settingId": "device_vendor_msft_policy_config_microsoft_edgev93~policy~microsoft_edge~passwordmanager_primarypasswordsetting_primarypasswordsetting",
-    "settingName": "Configures a setting that asks users to enter their device password while using password autofill (Device)",
+    "settingName": "Configures a setting that asks users to enter their device password while using password autofill (Device) (Currently Unavailable)",
     "settingDescription": "",
     "keywords": [
       "PrimaryPasswordSetting",
@@ -195919,16 +196141,30 @@
     "categoryName": "Windows Subsystem For Linux"
   },
   {
-    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~httpauthentication_allhttpauthschemesallowedforproxies",
-    "settingName": "List of proxy servers that allow all HTTP authentication schemes (User)",
-    "settingDescription": "Set this policy to specify which proxy servers allow all the HTTP authentication schemes Microsoft Edge supports, regardless of the 'AuthSchemes' (Supported authentication schemes) policy.\n\nFormat the proxy server pattern according to the URL blocklist filter format (https://go.microsoft.com/fwlink/?linkid=2095322). Up to 1,000 exceptions can be defined. Invalid patterns are ignored.\nWildcards are allowed for the host component (for example, '*:8080' matches all proxies on port 8080). A hostname (for example, 'proxy.example.com') also matches its subdomains. To match a host exactly and exclude its subdomains, prepend it with a dot (for example, '.proxy.example.com').\n\nIf you configure this policy with an empty list, no exceptions apply to proxy authentication.\n\nIf you don't configure this policy, in versions earlier than 161, exceptions in 'AllHttpAuthSchemesAllowedForOrigins' (List of origins that allow all HTTP authentication) also apply to proxy authentication. Starting in version 161, those exceptions don't apply to proxy authentication.\n\nFor proxy servers that match an applicable exception, all supported HTTP authentication schemes are allowed. For proxy servers that don't match an applicable exception, only the schemes specified in 'AuthSchemes' are supported. If that policy isn't configured, the default schemes are supported instead.\n\nExample value:\n\nhttps://proxy.example.com:8443\nproxy.example.com:8080\n*.corp.example.com:8080",
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixbulkextractionallowed",
+    "settingName": "Allow bulk extraction in Custom Remixes (User)",
+    "settingDescription": "This policy allows your organization to control whether users can perform bulk extraction of page content, including images and links, with Custom Remixes in Microsoft Edge.\n\nIf you enable this policy, Custom Remixes can perform bulk extraction, subject to baseline Remix system safeguards.\n\nIf you disable this policy, requests to generate Custom Remixes that perform bulk extraction are blocked. Users see a message that their organization has blocked the action.\n\nThis policy applies only to Custom Remix generation. It doesn't prevent previously saved Custom Remixes from running or require them to be regenerated. Appearance Remix isn't affected.\n\nIf you don't configure this policy, no additional restriction on bulk extraction is applied.\n\nThis policy doesn't enable Remix when RemixAvailability disables it, allow Custom Remixes when RemixCustomRemixesAllowed disables them, or override RemixDomainBlocklist. Baseline Remix system safeguards are always enforced. Organizations can't use this policy to change those safeguards or author custom rules.",
     "keywords": [
-      "AllHttpAuthSchemesAllowedForProxies",
-      "List of proxy servers that allow all HTTP authentication schemes",
-      "\\Microsoft Edge\\HTTP authentication",
+      "RemixBulkExtractionAllowed",
+      "Allow bulk extraction in Custom Remixes",
+      "\\Microsoft Edge\\Remix settings",
       "Both",
       "Software\\Policies\\Microsoft\\Edge",
-      "HTTP authentication"
+      "Remix settings"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
+    "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixcustomremixesallowed",
+    "settingName": "Allow Custom Remixes",
+    "settingDescription": "This policy allows your organization to control whether users can create and use Custom Remixes in Microsoft Edge.\n\nIf you enable this policy, users can create and use Custom Remixes.\n\nIf you disable this policy, users can't create, edit, or use Custom Remixes, including saved remixes. The Custom option is disabled and shows that it is managed by the organization. Appearance Remix remains available on domains not blocked by RemixDomainBlocklist. Previously saved remixes that can't be identified as Appearance Remixes are also blocked.\n\nIf you don't configure this policy, users can create and use Custom Remixes.\n\nThis policy doesn't enable Remix when RemixAvailability disables it or override RemixBulkExtractionAllowed. Baseline Remix system safeguards are always enforced. Organizations can't use this policy to change those safeguards or author custom rules.",
+    "keywords": [
+      "RemixCustomRemixesAllowed",
+      "Allow Custom Remixes",
+      "\\Microsoft Edge\\Remix settings",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "Remix settings"
     ],
     "categoryName": "Microsoft Edge"
   },
@@ -203731,6 +203967,20 @@
     "categoryName": "Microsoft Edge - Default Settings (users can override)"
   },
   {
+    "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~httpauthentication_allhttpauthschemesallowedforproxies",
+    "settingName": "List of proxy servers that allow all HTTP authentication schemes (User)",
+    "settingDescription": "Set this policy to specify which proxy servers allow all the HTTP authentication schemes Microsoft Edge supports, regardless of the 'AuthSchemes' (Supported authentication schemes) policy.\n\nFormat the proxy server pattern according to the URL blocklist filter format (https://go.microsoft.com/fwlink/?linkid=2095322). Up to 1,000 exceptions can be defined. Invalid patterns are ignored.\nWildcards are allowed for the host component (for example, '*:8080' matches all proxies on port 8080). A hostname (for example, 'proxy.example.com') also matches its subdomains. To match a host exactly and exclude its subdomains, prepend it with a dot (for example, '.proxy.example.com').\n\nIf you configure this policy with an empty list, no exceptions apply to proxy authentication.\n\nIf you don't configure this policy, in versions earlier than 161, exceptions in 'AllHttpAuthSchemesAllowedForOrigins' (List of origins that allow all HTTP authentication) also apply to proxy authentication. Starting in version 161, those exceptions don't apply to proxy authentication.\n\nFor proxy servers that match an applicable exception, all supported HTTP authentication schemes are allowed. For proxy servers that don't match an applicable exception, only the schemes specified in 'AuthSchemes' are supported. If that policy isn't configured, the default schemes are supported instead.\n\nExample value:\n\nhttps://proxy.example.com:8443\nproxy.example.com:8080\n*.corp.example.com:8080",
+    "keywords": [
+      "AllHttpAuthSchemesAllowedForProxies",
+      "List of proxy servers that allow all HTTP authentication schemes",
+      "\\Microsoft Edge\\HTTP authentication",
+      "Both",
+      "Software\\Policies\\Microsoft\\Edge",
+      "HTTP authentication"
+    ],
+    "categoryName": "Microsoft Edge"
+  },
+  {
     "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~extensions_extensioninstallforcelist_extensioninstallforcelistdesc",
     "settingName": "Extension/App IDs and update URLs to be silently installed (User)",
     "settingDescription": "",
@@ -203759,7 +204009,7 @@
   },
   {
     "settingId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~startup_restoreonstartup_restoreonstartup",
-    "settingName": "Action to take on startup (User)",
+    "settingName": "Action to take on startup (User) (Currently Unavailable)",
     "settingDescription": "",
     "keywords": [
       "RestoreOnStartup",
@@ -203875,7 +204125,7 @@
   },
   {
     "settingId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~startup_restoreonstartup_restoreonstartup",
-    "settingName": "Action to take on startup (Device)",
+    "settingName": "Action to take on startup (Device) (Currently Unavailable)",
     "settingDescription": "",
     "keywords": [
       "RestoreOnStartup",
